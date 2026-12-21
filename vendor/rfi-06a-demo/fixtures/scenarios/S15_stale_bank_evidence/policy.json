@@ -1,0 +1,30 @@
+{
+  "verification_cutoff_date": "2026-11-30",
+  "period_start": "2026-11-01",
+  "period_end": "2026-11-30",
+  "as_of_timestamp": "2026-12-02T10:00:00-08:00",
+  "bank_freshness_max_business_hours": 24,
+  "settlement_window_business_days": {
+    "E_TRANSFER": 1,
+    "EFT_PAD": 5,
+    "CHEQUE": 6,
+    "WIRE": 1
+  },
+  "match_date_window_business_days": 3,
+  "gst_rate": "0.05",
+  "variance_tolerance": "0.00",
+  "bc_statutory_holidays": [
+    "2026-01-01",
+    "2026-02-16",
+    "2026-04-03",
+    "2026-05-18",
+    "2026-07-01",
+    "2026-08-03",
+    "2026-09-07",
+    "2026-10-12",
+    "2026-11-11",
+    "2026-12-25",
+    "2026-12-26"
+  ],
+  "outstanding_item_max_age_days": 180
+}

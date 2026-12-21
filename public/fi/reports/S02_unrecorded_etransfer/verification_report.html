@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Consolidated Owner Disbursement Review</title></head><body>
+# Consolidated Owner Disbursement Review<br>
+<br>
+Specification: RFI-03 v1.1 / RFI-04 prototype<br>
+Verification cutoff: 2026-11-30<br>
+Period: 2026-11-01 to 2026-11-30<br>
+As of: 2026-12-02T10:00:00-08:00<br>
+<br>
+Human action only. This package does not initiate payment.<br>
+<br>
+## 1. Eligible for Human Review<br>
+<br>
+None.<br>
+<br>
+## 2. No Disbursement Required<br>
+<br>
+None.<br>
+<br>
+## 3. Needs Investigation<br>
+<br>
+None.<br>
+<br>
+## 4. Blocked<br>
+<br>
+| Owner | Property | Buildium proposed | Independent eligible | Variance | Failed controls |<br>
+| --- | --- | ---: | ---: | ---: | --- |<br>
+| OWN-A | PROP-A | 4590.50 | 2758.50 | 1832.00 | C-07, C-08A, C-09A, C-10, C-14, C-15 |<br>
+| OWN-B | PROP-B | 1802.45 | 1802.45 | 0.00 | C-08A |<br>
+| OWN-C | PROP-C | 1918.20 | 1918.20 | 0.00 | C-08A |<br>
+| OWN-D | PROP-D | 1511.65 | 1511.65 | 0.00 | C-08A |<br>
+<br>
+- OWN-A / PROP-A:<br>
+  - three-way recon failed: leg1 17763.20 leg2 15763.20 leg3 15763.20<br>
+  - Buildium management fee 336.00 != independent 176.00<br>
+  - Buildium fee GST 16.80 != independent 8.80<br>
+  - posted ledger fees do not equal independently recalculated fees<br>
+  - draw variance 1832.00 exceeds tolerance 0.00<br>
+  - post-draw unrestricted cash -1332.00 breaches reserve 500.00 or is negative<br>
+  - post-draw principal -1500.00 is negative<br>
+  - unrecorded high-confidence e-transfer BMO-UNREC-A2 excluded from disbursement<br>
+- OWN-B / PROP-B:<br>
+  - three-way recon failed: leg1 17763.20 leg2 15763.20 leg3 15763.20<br>
+- OWN-C / PROP-C:<br>
+  - three-way recon failed: leg1 17763.20 leg2 15763.20 leg3 15763.20<br>
+- OWN-D / PROP-D:<br>
+  - three-way recon failed: leg1 17763.20 leg2 15763.20 leg3 15763.20<br>
+<br>
+## Three-Way Reconciliation Proofs<br>
+<br>
+### TRUST-OP-01<br>
+<br>
+- Cutoff: 2026-11-30<br>
+- Leg 1 adjusted bank (BMO closing + deposits in transit − outstanding payments): 17763.20<br>
+- Leg 2 reported trust-register balance: 15763.20<br>
+- Leg 3 sum of reported principal balances: 15763.20<br>
+- Legs agree: no<br>
+- Fourth check recomputed principal sum: 15763.20 (register agrees; recomputation passed)<br>
+<br>
+## Pooled Available Funds Proofs<br>
+<br>
+### TRUST-OP-01<br>
+<br>
+- BMO available balance: 17763.20<br>
+- Restricted deposits held in account: 5340.40<br>
+- Unidentified suspense held: 0.00<br>
+- Outstanding unpaid cheques and EFTs: 0.00<br>
+- Approved unpaid vendor bills: 600.00<br>
+- Proposed owner draws: 9822.80<br>
+- Pooled available surplus: 2000.00<br>
+<br>
+## E-Transfer Triage Queue<br>
+<br>
+| Bank transaction | Amount | Sender | State | Detail |<br>
+| --- | ---: | --- | --- | --- |<br>
+| BMO-B1 | 2300.00 | Tenant Casey | ALREADY_RECORDED_MATCHED | matched to Buildium |<br>
+| BMO-D1 | 2100.00 | Tenant Ellis | ALREADY_RECORDED_MATCHED | matched to Buildium |<br>
+| BMO-UNREC-A2 | 2000.00 | Tenant Blair | UNRECORDED_HIGH_CONFIDENCE | unique active lease match; proposed entry only, never disbursed |<br>
+<br>
+## Banking Evidence<br>
+<br>
+- TRUST-OP-01: coverage ok, cutoff ok, freshness ok, closing 17763.20, available 17763.20
+</body></html>

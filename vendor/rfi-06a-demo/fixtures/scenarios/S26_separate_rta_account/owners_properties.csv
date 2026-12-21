@@ -1,0 +1,5 @@
+owner_id,property_id,unit_id,operating_trust_account_id,deposit_trust_account_id,agreement_id,agreement_status,mgmt_fee_type,mgmt_fee_rate,mgmt_fee_min,placement_fee_type,placement_fee_value,gst_applicable,required_reserve,opening_unrestricted_owner_balance
+OWN-A,PROP-A,UNIT-A,TRUST-OP-01,TRUST-RTA-01,AGR-OWN-A,ACTIVE,PERCENT_COLLECTED,0.08,0.00,FLAT,0.00,true,500.00,1500.00
+OWN-B,PROP-B,UNIT-B1,TRUST-OP-01,TRUST-RTA-01,AGR-OWN-B,ACTIVE,PERCENT_COLLECTED,0.10,0.00,FLAT,500.00,true,500.00,800.00
+OWN-C,PROP-C,UNIT-C1,TRUST-OP-01,TRUST-RTA-01,AGR-OWN-C,ACTIVE,FLAT,0.00,150.00,FLAT,0.00,true,500.00,2000.00
+OWN-D,PROP-D,UNIT-D1,TRUST-OP-01,TRUST-RTA-01,AGR-OWN-D,ACTIVE,MIN_OR_PERCENT,0.08,200.00,FLAT,0.00,true,500.00,1200.00

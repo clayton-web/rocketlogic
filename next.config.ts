@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  outputFileTracingIncludes: {
+    "/api/fi/files/[scenarioId]/[filename]": ["./public/fi/reports/**/*"],
+  },
 };
 
 export default nextConfig;

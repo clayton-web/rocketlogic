@@ -1,0 +1,1868 @@
+{
+  "approval_boundary": "Eligibility for human review is not financial approval. This demonstration cannot approve, release, or pay a disbursement.",
+  "as_of_timestamp": "2026-12-02T10:00:00-08:00",
+  "banking_status": {
+    "TRUST-OP-01": {
+      "available_balance": "19563.20",
+      "available_balance_present": true,
+      "closing_balance": "19563.20",
+      "coverage_ok": true,
+      "credits": "12200.00",
+      "cutoff_ok": true,
+      "debits": "3336.80",
+      "elapsed_business_hours": "2.0000",
+      "freshness_ok": true,
+      "generated_at": "2026-12-02T08:00:00-08:00",
+      "math_ok": true,
+      "ok": true,
+      "opening_balance": "10700.00",
+      "period_end": "2026-11-30",
+      "period_start": "2026-11-01"
+    }
+  },
+  "downloads": [
+    {
+      "href": "/api/fi/files/S03_unrecorded_unidentified/verification_run_summary.json",
+      "label": "Run summary (JSON)",
+      "name": "verification_run_summary.json"
+    },
+    {
+      "href": "/api/fi/files/S03_unrecorded_unidentified/owner_verification_results.json",
+      "label": "Owner results (JSON)",
+      "name": "owner_verification_results.json"
+    },
+    {
+      "href": "/api/fi/files/S03_unrecorded_unidentified/owner_verification_results.csv",
+      "label": "Owner results (CSV)",
+      "name": "owner_verification_results.csv"
+    },
+    {
+      "href": "/api/fi/files/S03_unrecorded_unidentified/verification_report.md",
+      "label": "Verification report (Markdown)",
+      "name": "verification_report.md"
+    },
+    {
+      "href": "/api/fi/files/S03_unrecorded_unidentified/verification_report.html",
+      "label": "Verification report (HTML)",
+      "name": "verification_report.html"
+    },
+    {
+      "href": "/api/fi/files/S03_unrecorded_unidentified/trace_log.jsonl",
+      "label": "Audit trace log",
+      "name": "trace_log.jsonl"
+    }
+  ],
+  "eligibility_counts": {
+    "BLOCKED": 4,
+    "ELIGIBLE_FOR_HUMAN_REVIEW": 0,
+    "NEEDS_INVESTIGATION": 0,
+    "NO_DISBURSEMENT_REQUIRED": 0
+  },
+  "engine_owner_results": [
+    {
+      "buildium_fee_gst": "16.80",
+      "buildium_mgmt_fee": "336.00",
+      "buildium_placement_fee": "0.00",
+      "buildium_proposed_amount": "4590.50",
+      "carveout_rows": [
+        {
+          "amount": "29.70",
+          "liability_id": "INT-TEN-A1",
+          "type": "RTA_INTEREST"
+        },
+        {
+          "amount": "27.00",
+          "liability_id": "INT-TEN-A2",
+          "type": "RTA_INTEREST"
+        }
+      ],
+      "current_period_prior_disbursements": "0.00",
+      "discrepancies": [
+        "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20"
+      ],
+      "eligibility": "BLOCKED",
+      "failed_control_ids": [
+        "C-08A"
+      ],
+      "fee_gst": "16.80",
+      "fees_already_posted_to_ledger": true,
+      "independent_eligible_disbursement": "4590.50",
+      "independently_calculated_fees_and_gst": "352.80",
+      "investigation_items": [],
+      "management_fee": "336.00",
+      "missing_evidence": [],
+      "opening_unrestricted_owner_balance": "1500.00",
+      "other_authorized_deductions": "0.00",
+      "outstanding_unpaid_obligations": "0.00",
+      "owner_borne_restricted_carveouts": "56.70",
+      "owner_id": "OWN-A",
+      "paid_bill_ids": [
+        "BILL-LAND-A"
+      ],
+      "placement_fee": "0.00",
+      "post_draw_unrestricted": "500.00",
+      "pre_draw_principal": "5090.50",
+      "prior_disbursement_ids": [],
+      "property_id": "PROP-A",
+      "raw_distributable_surplus": "4590.50",
+      "required_reserve": "500.00",
+      "trace_refs": [
+        "T00039",
+        "T00053",
+        "T00054",
+        "T00055",
+        "T00065"
+      ],
+      "trust_account_id": "TRUST-OP-01",
+      "unpaid_bill_ids": [],
+      "unrestricted_available_before_reserve": "5090.50",
+      "variance": "0.00",
+      "verified_paid_vendor_expenses": "200.00",
+      "verified_settled_owner_receipts": "4200.00",
+      "verified_settled_rent": "4200.00"
+    },
+    {
+      "buildium_fee_gst": "36.50",
+      "buildium_mgmt_fee": "230.00",
+      "buildium_placement_fee": "500.00",
+      "buildium_proposed_amount": "1802.45",
+      "carveout_rows": [
+        {
+          "amount": "31.05",
+          "liability_id": "INT-TEN-B1",
+          "type": "RTA_INTEREST"
+        }
+      ],
+      "current_period_prior_disbursements": "0.00",
+      "discrepancies": [
+        "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20"
+      ],
+      "eligibility": "BLOCKED",
+      "failed_control_ids": [
+        "C-08A"
+      ],
+      "fee_gst": "36.50",
+      "fees_already_posted_to_ledger": true,
+      "independent_eligible_disbursement": "1802.45",
+      "independently_calculated_fees_and_gst": "766.50",
+      "investigation_items": [],
+      "management_fee": "230.00",
+      "missing_evidence": [],
+      "opening_unrestricted_owner_balance": "800.00",
+      "other_authorized_deductions": "0.00",
+      "outstanding_unpaid_obligations": "0.00",
+      "owner_borne_restricted_carveouts": "31.05",
+      "owner_id": "OWN-B",
+      "paid_bill_ids": [],
+      "placement_fee": "500.00",
+      "post_draw_unrestricted": "500.00",
+      "pre_draw_principal": "2302.45",
+      "prior_disbursement_ids": [],
+      "property_id": "PROP-B",
+      "raw_distributable_surplus": "1802.45",
+      "required_reserve": "500.00",
+      "trace_refs": [
+        "T00040",
+        "T00056",
+        "T00057",
+        "T00058",
+        "T00066"
+      ],
+      "trust_account_id": "TRUST-OP-01",
+      "unpaid_bill_ids": [],
+      "unrestricted_available_before_reserve": "2302.45",
+      "variance": "0.00",
+      "verified_paid_vendor_expenses": "0.00",
+      "verified_settled_owner_receipts": "2300.00",
+      "verified_settled_rent": "2300.00"
+    },
+    {
+      "buildium_fee_gst": "7.50",
+      "buildium_mgmt_fee": "150.00",
+      "buildium_placement_fee": "0.00",
+      "buildium_proposed_amount": "1918.20",
+      "carveout_rows": [
+        {
+          "amount": "24.30",
+          "liability_id": "INT-TEN-C1",
+          "type": "RTA_INTEREST"
+        }
+      ],
+      "current_period_prior_disbursements": "1000.00",
+      "discrepancies": [
+        "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20"
+      ],
+      "eligibility": "BLOCKED",
+      "failed_control_ids": [
+        "C-08A"
+      ],
+      "fee_gst": "7.50",
+      "fees_already_posted_to_ledger": true,
+      "independent_eligible_disbursement": "1918.20",
+      "independently_calculated_fees_and_gst": "157.50",
+      "investigation_items": [],
+      "management_fee": "150.00",
+      "missing_evidence": [],
+      "opening_unrestricted_owner_balance": "2000.00",
+      "other_authorized_deductions": "0.00",
+      "outstanding_unpaid_obligations": "0.00",
+      "owner_borne_restricted_carveouts": "24.30",
+      "owner_id": "OWN-C",
+      "paid_bill_ids": [
+        "BILL-LAND-C"
+      ],
+      "placement_fee": "0.00",
+      "post_draw_unrestricted": "500.00",
+      "pre_draw_principal": "2418.20",
+      "prior_disbursement_ids": [
+        "DISB-C"
+      ],
+      "property_id": "PROP-C",
+      "raw_distributable_surplus": "1918.20",
+      "required_reserve": "500.00",
+      "trace_refs": [
+        "T00041",
+        "T00059",
+        "T00060",
+        "T00061",
+        "T00067"
+      ],
+      "trust_account_id": "TRUST-OP-01",
+      "unpaid_bill_ids": [],
+      "unrestricted_available_before_reserve": "2418.20",
+      "variance": "0.00",
+      "verified_paid_vendor_expenses": "200.00",
+      "verified_settled_owner_receipts": "1800.00",
+      "verified_settled_rent": "1800.00"
+    },
+    {
+      "buildium_fee_gst": "10.00",
+      "buildium_mgmt_fee": "200.00",
+      "buildium_placement_fee": "0.00",
+      "buildium_proposed_amount": "1511.65",
+      "carveout_rows": [
+        {
+          "amount": "28.35",
+          "liability_id": "INT-TEN-D1",
+          "type": "RTA_INTEREST"
+        }
+      ],
+      "current_period_prior_disbursements": "0.00",
+      "discrepancies": [
+        "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20"
+      ],
+      "eligibility": "BLOCKED",
+      "failed_control_ids": [
+        "C-08A"
+      ],
+      "fee_gst": "10.00",
+      "fees_already_posted_to_ledger": true,
+      "independent_eligible_disbursement": "1511.65",
+      "independently_calculated_fees_and_gst": "210.00",
+      "investigation_items": [],
+      "management_fee": "200.00",
+      "missing_evidence": [],
+      "opening_unrestricted_owner_balance": "1200.00",
+      "other_authorized_deductions": "0.00",
+      "outstanding_unpaid_obligations": "600.00",
+      "owner_borne_restricted_carveouts": "28.35",
+      "owner_id": "OWN-D",
+      "paid_bill_ids": [
+        "BILL-D-PLUMB"
+      ],
+      "placement_fee": "0.00",
+      "post_draw_unrestricted": "500.00",
+      "pre_draw_principal": "2611.65",
+      "prior_disbursement_ids": [],
+      "property_id": "PROP-D",
+      "raw_distributable_surplus": "1511.65",
+      "required_reserve": "500.00",
+      "trace_refs": [
+        "T00042",
+        "T00062",
+        "T00063",
+        "T00064",
+        "T00068"
+      ],
+      "trust_account_id": "TRUST-OP-01",
+      "unpaid_bill_ids": [
+        "BILL-D-ELEC"
+      ],
+      "unrestricted_available_before_reserve": "2011.65",
+      "variance": "0.00",
+      "verified_paid_vendor_expenses": "450.00",
+      "verified_settled_owner_receipts": "2100.00",
+      "verified_settled_rent": "2100.00"
+    }
+  ],
+  "etransfer_triage": [
+    {
+      "amount": "2300.00",
+      "bank_tx_id": "BMO-B1",
+      "counterparty_name": "Tenant Casey",
+      "detail": "matched to Buildium",
+      "matched_entry_ids": [
+        "RCPT-B1"
+      ],
+      "memo": "REF-B1",
+      "owner_ids": [
+        "OWN-B"
+      ],
+      "proposed_entry": null,
+      "recorded_in_suspense": false,
+      "state": "ALREADY_RECORDED_MATCHED"
+    },
+    {
+      "amount": "2100.00",
+      "bank_tx_id": "BMO-D1",
+      "counterparty_name": "Tenant Ellis",
+      "detail": "matched to Buildium",
+      "matched_entry_ids": [
+        "RCPT-D1"
+      ],
+      "memo": "REF-D1",
+      "owner_ids": [
+        "OWN-D"
+      ],
+      "proposed_entry": null,
+      "recorded_in_suspense": false,
+      "state": "ALREADY_RECORDED_MATCHED"
+    },
+    {
+      "amount": "1800.00",
+      "bank_tx_id": "BMO-UNK-1800",
+      "counterparty_name": "",
+      "detail": "unrecorded unidentified receipt",
+      "matched_entry_ids": [],
+      "memo": "",
+      "owner_ids": [],
+      "proposed_entry": null,
+      "recorded_in_suspense": false,
+      "state": "UNIDENTIFIED_PAYMENT"
+    }
+  ],
+  "evidence": {
+    "ambiguous": [],
+    "input_sha256": {
+      "bmo_export_meta.json": "d4baaeb012312ad10defde6dff8fbd007ce034e87223b01f29c16b0b3a6226bd",
+      "bmo_transactions.csv": "260d63420df59427fcf2e430d945d1733ac84d9e0b3ba12ad837697cf01aaddc",
+      "buildium_ledger.csv": "b5f1c934fde1afd8c9163024cac86099f663e47b08be22c40b182bd4e47f16ae",
+      "buildium_principal_balances.csv": "c6273fdeac7989dbf39fc93be35dcf07180562647f8b2fe60312f878a4a1ab7e",
+      "buildium_proposed_draws.csv": "109dc11c3350d038206de8f4a0b919010597076c3aa197acd95a09db9e6963fd",
+      "buildium_trust_register_summary.csv": "a3b143c64b9fa6e3353e81af4fcc473911354084fc6f8f6cb37bdc876221b327",
+      "leases.csv": "0edebb0d648a774ae5573e6b81ca9e4e9c884abe2c8c400108762d25ccbb3215",
+      "owners_properties.csv": "34cf2deb98b809cdf4dc02e8fb5ab3fa23298959218d03a87fed21a196615297",
+      "policy.json": "245cfa553eca4597555b4d2796fadd1c6e66ada662c3ead46a31dab8b25c78be",
+      "restricted_liabilities.csv": "340936bd29492db96d8fd70060de3647bd9943a7510d8cc5b9ac259485891c06",
+      "trust_accounts.csv": "2964948f5c9d30cf30f581228879b47fcd88c3afa2c6cdbe5028826cd0890e20",
+      "vendor_bills.csv": "e88dac8f4b8fa9fcc7ad63cd0b2244df62700d3e7186703ad2b3a5f5911cd65d"
+    },
+    "ledger": [
+      {
+        "amount": "2200.00",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "RCPT-A1",
+        "entry_type": "RENT_RECEIPT",
+        "instrument": "EFT_PAD",
+        "owner_id": "OWN-A",
+        "posted_date": "2026-11-03",
+        "property_id": "PROP-A",
+        "reference": "REF-A1",
+        "source_doc_ref": "DOC-RCPT-A1",
+        "source_row": 2,
+        "status": "CLEARED",
+        "tenant_id": "TEN-A1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A1"
+      },
+      {
+        "amount": "2000.00",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "RCPT-A2",
+        "entry_type": "RENT_RECEIPT",
+        "instrument": "CHEQUE",
+        "owner_id": "OWN-A",
+        "posted_date": "2026-11-04",
+        "property_id": "PROP-A",
+        "reference": "REF-A2",
+        "source_doc_ref": "DOC-RCPT-A2",
+        "source_row": 3,
+        "status": "CLEARED",
+        "tenant_id": "TEN-A2",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A2"
+      },
+      {
+        "amount": "2300.00",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "RCPT-B1",
+        "entry_type": "RENT_RECEIPT",
+        "instrument": "E_TRANSFER",
+        "owner_id": "OWN-B",
+        "posted_date": "2026-11-05",
+        "property_id": "PROP-B",
+        "reference": "REF-B1",
+        "source_doc_ref": "DOC-RCPT-B1",
+        "source_row": 4,
+        "status": "CLEARED",
+        "tenant_id": "TEN-B1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-B1"
+      },
+      {
+        "amount": "1800.00",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "RCPT-C1",
+        "entry_type": "RENT_RECEIPT",
+        "instrument": "EFT_PAD",
+        "owner_id": "OWN-C",
+        "posted_date": "2026-11-03",
+        "property_id": "PROP-C",
+        "reference": "REF-C1",
+        "source_doc_ref": "DOC-RCPT-C1",
+        "source_row": 5,
+        "status": "CLEARED",
+        "tenant_id": "TEN-C1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-C1"
+      },
+      {
+        "amount": "2100.00",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "RCPT-D1",
+        "entry_type": "RENT_RECEIPT",
+        "instrument": "E_TRANSFER",
+        "owner_id": "OWN-D",
+        "posted_date": "2026-11-05",
+        "property_id": "PROP-D",
+        "reference": "REF-D1",
+        "source_doc_ref": "DOC-RCPT-D1",
+        "source_row": 6,
+        "status": "CLEARED",
+        "tenant_id": "TEN-D1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-D1"
+      },
+      {
+        "amount": "-29.70",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "ADJ-OWN-TEN-A1",
+        "entry_type": "ADJUSTMENT",
+        "instrument": "",
+        "owner_id": "OWN-A",
+        "posted_date": "2026-11-30",
+        "property_id": "PROP-A",
+        "reference": "RTA-INT",
+        "source_doc_ref": "DOC-ADJ-OWN-TEN-A1",
+        "source_row": 7,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A1"
+      },
+      {
+        "amount": "29.70",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "ADJ-DEP-TEN-A1",
+        "entry_type": "ADJUSTMENT",
+        "instrument": "",
+        "owner_id": "",
+        "posted_date": "2026-11-30",
+        "property_id": "PROP-A",
+        "reference": "RTA-INT",
+        "source_doc_ref": "DOC-ADJ-DEP-TEN-A1",
+        "source_row": 8,
+        "status": "CLEARED",
+        "tenant_id": "TEN-A1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A1"
+      },
+      {
+        "amount": "-27.00",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "ADJ-OWN-TEN-A2",
+        "entry_type": "ADJUSTMENT",
+        "instrument": "",
+        "owner_id": "OWN-A",
+        "posted_date": "2026-11-30",
+        "property_id": "PROP-A",
+        "reference": "RTA-INT",
+        "source_doc_ref": "DOC-ADJ-OWN-TEN-A2",
+        "source_row": 9,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A2"
+      },
+      {
+        "amount": "27.00",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "ADJ-DEP-TEN-A2",
+        "entry_type": "ADJUSTMENT",
+        "instrument": "",
+        "owner_id": "",
+        "posted_date": "2026-11-30",
+        "property_id": "PROP-A",
+        "reference": "RTA-INT",
+        "source_doc_ref": "DOC-ADJ-DEP-TEN-A2",
+        "source_row": 10,
+        "status": "CLEARED",
+        "tenant_id": "TEN-A2",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A2"
+      },
+      {
+        "amount": "-31.05",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "ADJ-OWN-TEN-B1",
+        "entry_type": "ADJUSTMENT",
+        "instrument": "",
+        "owner_id": "OWN-B",
+        "posted_date": "2026-11-30",
+        "property_id": "PROP-B",
+        "reference": "RTA-INT",
+        "source_doc_ref": "DOC-ADJ-OWN-TEN-B1",
+        "source_row": 11,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-B1"
+      },
+      {
+        "amount": "31.05",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "ADJ-DEP-TEN-B1",
+        "entry_type": "ADJUSTMENT",
+        "instrument": "",
+        "owner_id": "",
+        "posted_date": "2026-11-30",
+        "property_id": "PROP-B",
+        "reference": "RTA-INT",
+        "source_doc_ref": "DOC-ADJ-DEP-TEN-B1",
+        "source_row": 12,
+        "status": "CLEARED",
+        "tenant_id": "TEN-B1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-B1"
+      },
+      {
+        "amount": "-24.30",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "ADJ-OWN-TEN-C1",
+        "entry_type": "ADJUSTMENT",
+        "instrument": "",
+        "owner_id": "OWN-C",
+        "posted_date": "2026-11-30",
+        "property_id": "PROP-C",
+        "reference": "RTA-INT",
+        "source_doc_ref": "DOC-ADJ-OWN-TEN-C1",
+        "source_row": 13,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-C1"
+      },
+      {
+        "amount": "24.30",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "ADJ-DEP-TEN-C1",
+        "entry_type": "ADJUSTMENT",
+        "instrument": "",
+        "owner_id": "",
+        "posted_date": "2026-11-30",
+        "property_id": "PROP-C",
+        "reference": "RTA-INT",
+        "source_doc_ref": "DOC-ADJ-DEP-TEN-C1",
+        "source_row": 14,
+        "status": "CLEARED",
+        "tenant_id": "TEN-C1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-C1"
+      },
+      {
+        "amount": "-28.35",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "ADJ-OWN-TEN-D1",
+        "entry_type": "ADJUSTMENT",
+        "instrument": "",
+        "owner_id": "OWN-D",
+        "posted_date": "2026-11-30",
+        "property_id": "PROP-D",
+        "reference": "RTA-INT",
+        "source_doc_ref": "DOC-ADJ-OWN-TEN-D1",
+        "source_row": 15,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-D1"
+      },
+      {
+        "amount": "28.35",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "ADJ-DEP-TEN-D1",
+        "entry_type": "ADJUSTMENT",
+        "instrument": "",
+        "owner_id": "",
+        "posted_date": "2026-11-30",
+        "property_id": "PROP-D",
+        "reference": "RTA-INT",
+        "source_doc_ref": "DOC-ADJ-DEP-TEN-D1",
+        "source_row": 16,
+        "status": "CLEARED",
+        "tenant_id": "TEN-D1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-D1"
+      },
+      {
+        "amount": "352.80",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "FEE-A",
+        "entry_type": "MGMT_FEE",
+        "instrument": "",
+        "owner_id": "OWN-A",
+        "posted_date": "2026-11-18",
+        "property_id": "PROP-A",
+        "reference": "FEE-A",
+        "source_doc_ref": "DOC-FEE-A",
+        "source_row": 17,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": ""
+      },
+      {
+        "amount": "241.50",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "FEE-B",
+        "entry_type": "MGMT_FEE",
+        "instrument": "",
+        "owner_id": "OWN-B",
+        "posted_date": "2026-11-18",
+        "property_id": "PROP-B",
+        "reference": "FEE-B",
+        "source_doc_ref": "DOC-FEE-B",
+        "source_row": 18,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": ""
+      },
+      {
+        "amount": "525.00",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "PLC-B",
+        "entry_type": "PLACEMENT_FEE",
+        "instrument": "",
+        "owner_id": "OWN-B",
+        "posted_date": "2026-11-18",
+        "property_id": "PROP-B",
+        "reference": "PLC-B",
+        "source_doc_ref": "DOC-PLC-B",
+        "source_row": 19,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": ""
+      },
+      {
+        "amount": "157.50",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "FEE-C",
+        "entry_type": "MGMT_FEE",
+        "instrument": "",
+        "owner_id": "OWN-C",
+        "posted_date": "2026-11-18",
+        "property_id": "PROP-C",
+        "reference": "FEE-C",
+        "source_doc_ref": "DOC-FEE-C",
+        "source_row": 20,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": ""
+      },
+      {
+        "amount": "210.00",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "FEE-D",
+        "entry_type": "MGMT_FEE",
+        "instrument": "",
+        "owner_id": "OWN-D",
+        "posted_date": "2026-11-18",
+        "property_id": "PROP-D",
+        "reference": "FEE-D",
+        "source_doc_ref": "DOC-FEE-D",
+        "source_row": 21,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": ""
+      },
+      {
+        "amount": "450.00",
+        "bill_id": "BILL-D-PLUMB",
+        "deposit_batch_id": "",
+        "entry_id": "VP-D",
+        "entry_type": "VENDOR_PAYMENT",
+        "instrument": "",
+        "owner_id": "OWN-D",
+        "posted_date": "2026-11-16",
+        "property_id": "PROP-D",
+        "reference": "VP-D",
+        "source_doc_ref": "DOC-VP-D",
+        "source_row": 22,
+        "status": "CLEARED",
+        "tenant_id": "TEN-D1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-D1"
+      },
+      {
+        "amount": "200.00",
+        "bill_id": "BILL-LAND-A",
+        "deposit_batch_id": "",
+        "entry_id": "VP-A",
+        "entry_type": "VENDOR_PAYMENT",
+        "instrument": "",
+        "owner_id": "OWN-A",
+        "posted_date": "2026-11-17",
+        "property_id": "PROP-A",
+        "reference": "VP-A",
+        "source_doc_ref": "DOC-VP-A",
+        "source_row": 23,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A1"
+      },
+      {
+        "amount": "200.00",
+        "bill_id": "BILL-LAND-C",
+        "deposit_batch_id": "",
+        "entry_id": "VP-C",
+        "entry_type": "VENDOR_PAYMENT",
+        "instrument": "",
+        "owner_id": "OWN-C",
+        "posted_date": "2026-11-17",
+        "property_id": "PROP-C",
+        "reference": "VP-C",
+        "source_doc_ref": "DOC-VP-C",
+        "source_row": 24,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-C1"
+      },
+      {
+        "amount": "1000.00",
+        "bill_id": "",
+        "deposit_batch_id": "",
+        "entry_id": "DISB-C",
+        "entry_type": "OWNER_DISBURSEMENT",
+        "instrument": "",
+        "owner_id": "OWN-C",
+        "posted_date": "2026-11-20",
+        "property_id": "PROP-C",
+        "reference": "DISB-C",
+        "source_doc_ref": "DOC-DISB-C",
+        "source_row": 25,
+        "status": "CLEARED",
+        "tenant_id": "",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-C1"
+      }
+    ],
+    "load_errors": [],
+    "owners_properties": [
+      {
+        "agreement_id": "AGR-OWN-A",
+        "agreement_status": "ACTIVE",
+        "deposit_trust_account_id": "TRUST-OP-01",
+        "gst_applicable": true,
+        "mgmt_fee_min": "0.00",
+        "mgmt_fee_rate": "0.08",
+        "mgmt_fee_type": "PERCENT_COLLECTED",
+        "opening_unrestricted_owner_balance": "1500.00",
+        "operating_trust_account_id": "TRUST-OP-01",
+        "owner_id": "OWN-A",
+        "placement_fee_type": "FLAT",
+        "placement_fee_value": "0.00",
+        "property_id": "PROP-A",
+        "required_reserve": "500.00",
+        "source_row": 2,
+        "unit_id": "UNIT-A"
+      },
+      {
+        "agreement_id": "AGR-OWN-B",
+        "agreement_status": "ACTIVE",
+        "deposit_trust_account_id": "TRUST-OP-01",
+        "gst_applicable": true,
+        "mgmt_fee_min": "0.00",
+        "mgmt_fee_rate": "0.10",
+        "mgmt_fee_type": "PERCENT_COLLECTED",
+        "opening_unrestricted_owner_balance": "800.00",
+        "operating_trust_account_id": "TRUST-OP-01",
+        "owner_id": "OWN-B",
+        "placement_fee_type": "FLAT",
+        "placement_fee_value": "500.00",
+        "property_id": "PROP-B",
+        "required_reserve": "500.00",
+        "source_row": 3,
+        "unit_id": "UNIT-B1"
+      },
+      {
+        "agreement_id": "AGR-OWN-C",
+        "agreement_status": "ACTIVE",
+        "deposit_trust_account_id": "TRUST-OP-01",
+        "gst_applicable": true,
+        "mgmt_fee_min": "150.00",
+        "mgmt_fee_rate": "0.00",
+        "mgmt_fee_type": "FLAT",
+        "opening_unrestricted_owner_balance": "2000.00",
+        "operating_trust_account_id": "TRUST-OP-01",
+        "owner_id": "OWN-C",
+        "placement_fee_type": "FLAT",
+        "placement_fee_value": "0.00",
+        "property_id": "PROP-C",
+        "required_reserve": "500.00",
+        "source_row": 4,
+        "unit_id": "UNIT-C1"
+      },
+      {
+        "agreement_id": "AGR-OWN-D",
+        "agreement_status": "ACTIVE",
+        "deposit_trust_account_id": "TRUST-OP-01",
+        "gst_applicable": true,
+        "mgmt_fee_min": "200.00",
+        "mgmt_fee_rate": "0.08",
+        "mgmt_fee_type": "MIN_OR_PERCENT",
+        "opening_unrestricted_owner_balance": "1200.00",
+        "operating_trust_account_id": "TRUST-OP-01",
+        "owner_id": "OWN-D",
+        "placement_fee_type": "FLAT",
+        "placement_fee_value": "0.00",
+        "property_id": "PROP-D",
+        "required_reserve": "500.00",
+        "source_row": 5,
+        "unit_id": "UNIT-D1"
+      }
+    ],
+    "principal_balances": [
+      {
+        "as_of_date": "2026-11-30",
+        "principal_id": "OWN-A",
+        "principal_type": "OWNER",
+        "property_id": "PROP-A",
+        "reported_closing_balance": "5090.50",
+        "reported_opening_balance": "1500.00",
+        "source_report_ref": "BLD-PRIN-2026-11",
+        "source_row": 2,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "principal_id": "OWN-B",
+        "principal_type": "OWNER",
+        "property_id": "PROP-B",
+        "reported_closing_balance": "2302.45",
+        "reported_opening_balance": "800.00",
+        "source_report_ref": "BLD-PRIN-2026-11",
+        "source_row": 3,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "principal_id": "OWN-C",
+        "principal_type": "OWNER",
+        "property_id": "PROP-C",
+        "reported_closing_balance": "2418.20",
+        "reported_opening_balance": "2000.00",
+        "source_report_ref": "BLD-PRIN-2026-11",
+        "source_row": 4,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "principal_id": "OWN-D",
+        "principal_type": "OWNER",
+        "property_id": "PROP-D",
+        "reported_closing_balance": "2611.65",
+        "reported_opening_balance": "1200.00",
+        "source_report_ref": "BLD-PRIN-2026-11",
+        "source_row": 5,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "principal_id": "TEN-A1",
+        "principal_type": "TENANT_DEPOSIT",
+        "property_id": "PROP-A",
+        "reported_closing_balance": "1129.70",
+        "reported_opening_balance": "1100.00",
+        "source_report_ref": "BLD-PRIN-2026-11",
+        "source_row": 6,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "principal_id": "TEN-A2",
+        "principal_type": "TENANT_DEPOSIT",
+        "property_id": "PROP-A",
+        "reported_closing_balance": "1027.00",
+        "reported_opening_balance": "1000.00",
+        "source_report_ref": "BLD-PRIN-2026-11",
+        "source_row": 7,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "principal_id": "TEN-B1",
+        "principal_type": "TENANT_DEPOSIT",
+        "property_id": "PROP-B",
+        "reported_closing_balance": "1181.05",
+        "reported_opening_balance": "1150.00",
+        "source_report_ref": "BLD-PRIN-2026-11",
+        "source_row": 8,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "principal_id": "TEN-C1",
+        "principal_type": "TENANT_DEPOSIT",
+        "property_id": "PROP-C",
+        "reported_closing_balance": "924.30",
+        "reported_opening_balance": "900.00",
+        "source_report_ref": "BLD-PRIN-2026-11",
+        "source_row": 9,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "principal_id": "TEN-D1",
+        "principal_type": "TENANT_DEPOSIT",
+        "property_id": "PROP-D",
+        "reported_closing_balance": "1078.35",
+        "reported_opening_balance": "1050.00",
+        "source_report_ref": "BLD-PRIN-2026-11",
+        "source_row": 10,
+        "trust_account_id": "TRUST-OP-01"
+      }
+    ],
+    "proposed_draws": [
+      {
+        "as_of_date": "2026-11-30",
+        "buildium_fee_gst": "16.80",
+        "buildium_mgmt_fee": "336.00",
+        "buildium_placement_fee": "0.00",
+        "draw_proposal_id": "DRAW-A",
+        "fees_already_posted_to_ledger": true,
+        "owner_id": "OWN-A",
+        "property_id": "PROP-A",
+        "proposed_amount": "4590.50",
+        "source_row": 2,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "buildium_fee_gst": "36.50",
+        "buildium_mgmt_fee": "230.00",
+        "buildium_placement_fee": "500.00",
+        "draw_proposal_id": "DRAW-B",
+        "fees_already_posted_to_ledger": true,
+        "owner_id": "OWN-B",
+        "property_id": "PROP-B",
+        "proposed_amount": "1802.45",
+        "source_row": 3,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "buildium_fee_gst": "7.50",
+        "buildium_mgmt_fee": "150.00",
+        "buildium_placement_fee": "0.00",
+        "draw_proposal_id": "DRAW-C",
+        "fees_already_posted_to_ledger": true,
+        "owner_id": "OWN-C",
+        "property_id": "PROP-C",
+        "proposed_amount": "1918.20",
+        "source_row": 4,
+        "trust_account_id": "TRUST-OP-01"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "buildium_fee_gst": "10.00",
+        "buildium_mgmt_fee": "200.00",
+        "buildium_placement_fee": "0.00",
+        "draw_proposal_id": "DRAW-D",
+        "fees_already_posted_to_ledger": true,
+        "owner_id": "OWN-D",
+        "property_id": "PROP-D",
+        "proposed_amount": "1511.65",
+        "source_row": 5,
+        "trust_account_id": "TRUST-OP-01"
+      }
+    ],
+    "restricted_liabilities": [
+      {
+        "as_of_date": "2026-11-30",
+        "closing_amount": "1100.00",
+        "funding_source": "SEPARATE_DEPOSIT",
+        "liability_id": "DEP-TEN-A1",
+        "liability_type": "SECURITY_DEPOSIT",
+        "opening_amount": "1100.00",
+        "owner_id": "OWN-A",
+        "period_change": "0.00",
+        "property_id": "PROP-A",
+        "source_row": 2,
+        "tenant_id": "TEN-A1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A1"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "closing_amount": "29.70",
+        "funding_source": "OWNER_CARVEOUT",
+        "liability_id": "INT-TEN-A1",
+        "liability_type": "RTA_INTEREST",
+        "opening_amount": "0.00",
+        "owner_id": "OWN-A",
+        "period_change": "29.70",
+        "property_id": "PROP-A",
+        "source_row": 3,
+        "tenant_id": "TEN-A1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A1"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "closing_amount": "1000.00",
+        "funding_source": "SEPARATE_DEPOSIT",
+        "liability_id": "DEP-TEN-A2",
+        "liability_type": "SECURITY_DEPOSIT",
+        "opening_amount": "1000.00",
+        "owner_id": "OWN-A",
+        "period_change": "0.00",
+        "property_id": "PROP-A",
+        "source_row": 4,
+        "tenant_id": "TEN-A2",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A2"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "closing_amount": "27.00",
+        "funding_source": "OWNER_CARVEOUT",
+        "liability_id": "INT-TEN-A2",
+        "liability_type": "RTA_INTEREST",
+        "opening_amount": "0.00",
+        "owner_id": "OWN-A",
+        "period_change": "27.00",
+        "property_id": "PROP-A",
+        "source_row": 5,
+        "tenant_id": "TEN-A2",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-A2"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "closing_amount": "1150.00",
+        "funding_source": "SEPARATE_DEPOSIT",
+        "liability_id": "DEP-TEN-B1",
+        "liability_type": "SECURITY_DEPOSIT",
+        "opening_amount": "1150.00",
+        "owner_id": "OWN-B",
+        "period_change": "0.00",
+        "property_id": "PROP-B",
+        "source_row": 6,
+        "tenant_id": "TEN-B1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-B1"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "closing_amount": "31.05",
+        "funding_source": "OWNER_CARVEOUT",
+        "liability_id": "INT-TEN-B1",
+        "liability_type": "RTA_INTEREST",
+        "opening_amount": "0.00",
+        "owner_id": "OWN-B",
+        "period_change": "31.05",
+        "property_id": "PROP-B",
+        "source_row": 7,
+        "tenant_id": "TEN-B1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-B1"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "closing_amount": "900.00",
+        "funding_source": "SEPARATE_DEPOSIT",
+        "liability_id": "DEP-TEN-C1",
+        "liability_type": "SECURITY_DEPOSIT",
+        "opening_amount": "900.00",
+        "owner_id": "OWN-C",
+        "period_change": "0.00",
+        "property_id": "PROP-C",
+        "source_row": 8,
+        "tenant_id": "TEN-C1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-C1"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "closing_amount": "24.30",
+        "funding_source": "OWNER_CARVEOUT",
+        "liability_id": "INT-TEN-C1",
+        "liability_type": "RTA_INTEREST",
+        "opening_amount": "0.00",
+        "owner_id": "OWN-C",
+        "period_change": "24.30",
+        "property_id": "PROP-C",
+        "source_row": 9,
+        "tenant_id": "TEN-C1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-C1"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "closing_amount": "1050.00",
+        "funding_source": "SEPARATE_DEPOSIT",
+        "liability_id": "DEP-TEN-D1",
+        "liability_type": "SECURITY_DEPOSIT",
+        "opening_amount": "1050.00",
+        "owner_id": "OWN-D",
+        "period_change": "0.00",
+        "property_id": "PROP-D",
+        "source_row": 10,
+        "tenant_id": "TEN-D1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-D1"
+      },
+      {
+        "as_of_date": "2026-11-30",
+        "closing_amount": "28.35",
+        "funding_source": "OWNER_CARVEOUT",
+        "liability_id": "INT-TEN-D1",
+        "liability_type": "RTA_INTEREST",
+        "opening_amount": "0.00",
+        "owner_id": "OWN-D",
+        "period_change": "28.35",
+        "property_id": "PROP-D",
+        "source_row": 11,
+        "tenant_id": "TEN-D1",
+        "trust_account_id": "TRUST-OP-01",
+        "unit_id": "UNIT-D1"
+      }
+    ],
+    "vendor_bills": [
+      {
+        "allocation_group_id": "",
+        "allocation_pct": "100.00",
+        "bill_id": "BILL-D-PLUMB",
+        "gst": "21.43",
+        "invoice_date": "2026-11-12",
+        "invoice_doc_present": true,
+        "invoice_number": "INV-450",
+        "owner_id": "OWN-D",
+        "property_id": "PROP-D",
+        "pst": "0.00",
+        "source_doc_ref": "DOC-BILL-D-PLUMB",
+        "source_row": 2,
+        "status": "PAID",
+        "subtotal": "428.57",
+        "total": "450.00",
+        "trust_account_id": "TRUST-OP-01",
+        "vendor_name": "Harbour Plumbing"
+      },
+      {
+        "allocation_group_id": "",
+        "allocation_pct": "100.00",
+        "bill_id": "BILL-D-ELEC",
+        "gst": "28.57",
+        "invoice_date": "2026-11-12",
+        "invoice_doc_present": true,
+        "invoice_number": "INV-600",
+        "owner_id": "OWN-D",
+        "property_id": "PROP-D",
+        "pst": "0.00",
+        "source_doc_ref": "DOC-BILL-D-ELEC",
+        "source_row": 3,
+        "status": "APPROVED_UNPAID",
+        "subtotal": "571.43",
+        "total": "600.00",
+        "trust_account_id": "TRUST-OP-01",
+        "vendor_name": "Cordova Electric"
+      },
+      {
+        "allocation_group_id": "ALLOC-LAND",
+        "allocation_pct": "50.00",
+        "bill_id": "BILL-LAND-A",
+        "gst": "9.52",
+        "invoice_date": "2026-11-12",
+        "invoice_doc_present": true,
+        "invoice_number": "INV-400",
+        "owner_id": "OWN-A",
+        "property_id": "PROP-A",
+        "pst": "0.00",
+        "source_doc_ref": "DOC-BILL-LAND-A",
+        "source_row": 4,
+        "status": "PAID",
+        "subtotal": "190.48",
+        "total": "200.00",
+        "trust_account_id": "TRUST-OP-01",
+        "vendor_name": "Cedar Landscaping"
+      },
+      {
+        "allocation_group_id": "ALLOC-LAND",
+        "allocation_pct": "50.00",
+        "bill_id": "BILL-LAND-C",
+        "gst": "9.52",
+        "invoice_date": "2026-11-12",
+        "invoice_doc_present": true,
+        "invoice_number": "INV-400",
+        "owner_id": "OWN-C",
+        "property_id": "PROP-C",
+        "pst": "0.00",
+        "source_doc_ref": "DOC-BILL-LAND-C",
+        "source_row": 5,
+        "status": "PAID",
+        "subtotal": "190.48",
+        "total": "200.00",
+        "trust_account_id": "TRUST-OP-01",
+        "vendor_name": "Cedar Landscaping"
+      }
+    ]
+  },
+  "headline": "One or more disbursements are blocked. The adjusted bank balance, the trust register, and the client balances do not agree.",
+  "matching": {
+    "ambiguous": [],
+    "batch_variances": [],
+    "matches": [
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "2200.00",
+        "bank_tx_id": "BMO-A1",
+        "batch_id": "",
+        "entry_ids": [
+          "RCPT-A1"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "2000.00",
+        "bank_tx_id": "BMO-A2",
+        "batch_id": "",
+        "entry_ids": [
+          "RCPT-A2"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "2300.00",
+        "bank_tx_id": "BMO-B1",
+        "batch_id": "",
+        "entry_ids": [
+          "RCPT-B1"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "1800.00",
+        "bank_tx_id": "BMO-C1",
+        "batch_id": "",
+        "entry_ids": [
+          "RCPT-C1"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "2100.00",
+        "bank_tx_id": "BMO-D1",
+        "batch_id": "",
+        "entry_ids": [
+          "RCPT-D1"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "352.80",
+        "bank_tx_id": "BMO-FEE-A",
+        "batch_id": "",
+        "entry_ids": [
+          "FEE-A"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "241.50",
+        "bank_tx_id": "BMO-FEE-B",
+        "batch_id": "",
+        "entry_ids": [
+          "FEE-B"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "525.00",
+        "bank_tx_id": "BMO-PLC-B",
+        "batch_id": "",
+        "entry_ids": [
+          "PLC-B"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "157.50",
+        "bank_tx_id": "BMO-FEE-C",
+        "batch_id": "",
+        "entry_ids": [
+          "FEE-C"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "210.00",
+        "bank_tx_id": "BMO-FEE-D",
+        "batch_id": "",
+        "entry_ids": [
+          "FEE-D"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "450.00",
+        "bank_tx_id": "BMO-VP-D",
+        "batch_id": "",
+        "entry_ids": [
+          "VP-D"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "200.00",
+        "bank_tx_id": "BMO-VP-A",
+        "batch_id": "",
+        "entry_ids": [
+          "VP-A"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "200.00",
+        "bank_tx_id": "BMO-VP-C",
+        "batch_id": "",
+        "entry_ids": [
+          "VP-C"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "1000.00",
+        "bank_tx_id": "BMO-DISB-C",
+        "batch_id": "",
+        "entry_ids": [
+          "DISB-C"
+        ],
+        "mode": "ONE_TO_ONE"
+      }
+    ],
+    "unbacked": []
+  },
+  "owners": [
+    {
+      "buildium_fee_gst": "16.80",
+      "buildium_mgmt_fee": "336.00",
+      "buildium_placement_fee": "0.00",
+      "buildium_proposed_amount": "4590.50",
+      "carveout_rows": [
+        {
+          "amount": "29.70",
+          "liability_id": "INT-TEN-A1",
+          "type": "RTA_INTEREST"
+        },
+        {
+          "amount": "27.00",
+          "liability_id": "INT-TEN-A2",
+          "type": "RTA_INTEREST"
+        }
+      ],
+      "current_period_prior_disbursements": "0.00",
+      "discrepancies": [
+        "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20"
+      ],
+      "eligibility": "BLOCKED",
+      "explanation": {
+        "approval_boundary": "Eligibility for human review is not financial approval. This demonstration cannot approve, release, or pay a disbursement.",
+        "eligibility": "BLOCKED",
+        "eligible_for_human_review": false,
+        "failed_control_ids": [
+          "C-08A"
+        ],
+        "financially_approved": false,
+        "headline": "The adjusted bank balance, the trust register, and the client balances do not agree.",
+        "reasons": [
+          {
+            "engine_message": "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20",
+            "kind": "blocked",
+            "plain": "The adjusted bank balance, the trust register, and the client balances do not agree.",
+            "rank": 16
+          }
+        ],
+        "status_label": "Blocked",
+        "status_summary": "This disbursement is blocked. It is not eligible for human review until the issues below are resolved. Nothing in this demonstration can approve or pay it."
+      },
+      "failed_control_ids": [
+        "C-08A"
+      ],
+      "fee_gst": "16.80",
+      "fees_already_posted_to_ledger": true,
+      "independent_eligible_disbursement": "4590.50",
+      "independently_calculated_fees_and_gst": "352.80",
+      "investigation_items": [],
+      "management_fee": "336.00",
+      "missing_evidence": [],
+      "opening_unrestricted_owner_balance": "1500.00",
+      "other_authorized_deductions": "0.00",
+      "outstanding_unpaid_obligations": "0.00",
+      "owner_borne_restricted_carveouts": "56.70",
+      "owner_id": "OWN-A",
+      "paid_bill_ids": [
+        "BILL-LAND-A"
+      ],
+      "placement_fee": "0.00",
+      "post_draw_unrestricted": "500.00",
+      "pre_draw_principal": "5090.50",
+      "prior_disbursement_ids": [],
+      "property_id": "PROP-A",
+      "raw_distributable_surplus": "4590.50",
+      "required_reserve": "500.00",
+      "trace_refs": [
+        "T00039",
+        "T00053",
+        "T00054",
+        "T00055",
+        "T00065"
+      ],
+      "trust_account_id": "TRUST-OP-01",
+      "unpaid_bill_ids": [],
+      "unrestricted_available_before_reserve": "5090.50",
+      "variance": "0.00",
+      "verified_paid_vendor_expenses": "200.00",
+      "verified_settled_owner_receipts": "4200.00",
+      "verified_settled_rent": "4200.00"
+    },
+    {
+      "buildium_fee_gst": "36.50",
+      "buildium_mgmt_fee": "230.00",
+      "buildium_placement_fee": "500.00",
+      "buildium_proposed_amount": "1802.45",
+      "carveout_rows": [
+        {
+          "amount": "31.05",
+          "liability_id": "INT-TEN-B1",
+          "type": "RTA_INTEREST"
+        }
+      ],
+      "current_period_prior_disbursements": "0.00",
+      "discrepancies": [
+        "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20"
+      ],
+      "eligibility": "BLOCKED",
+      "explanation": {
+        "approval_boundary": "Eligibility for human review is not financial approval. This demonstration cannot approve, release, or pay a disbursement.",
+        "eligibility": "BLOCKED",
+        "eligible_for_human_review": false,
+        "failed_control_ids": [
+          "C-08A"
+        ],
+        "financially_approved": false,
+        "headline": "The adjusted bank balance, the trust register, and the client balances do not agree.",
+        "reasons": [
+          {
+            "engine_message": "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20",
+            "kind": "blocked",
+            "plain": "The adjusted bank balance, the trust register, and the client balances do not agree.",
+            "rank": 16
+          }
+        ],
+        "status_label": "Blocked",
+        "status_summary": "This disbursement is blocked. It is not eligible for human review until the issues below are resolved. Nothing in this demonstration can approve or pay it."
+      },
+      "failed_control_ids": [
+        "C-08A"
+      ],
+      "fee_gst": "36.50",
+      "fees_already_posted_to_ledger": true,
+      "independent_eligible_disbursement": "1802.45",
+      "independently_calculated_fees_and_gst": "766.50",
+      "investigation_items": [],
+      "management_fee": "230.00",
+      "missing_evidence": [],
+      "opening_unrestricted_owner_balance": "800.00",
+      "other_authorized_deductions": "0.00",
+      "outstanding_unpaid_obligations": "0.00",
+      "owner_borne_restricted_carveouts": "31.05",
+      "owner_id": "OWN-B",
+      "paid_bill_ids": [],
+      "placement_fee": "500.00",
+      "post_draw_unrestricted": "500.00",
+      "pre_draw_principal": "2302.45",
+      "prior_disbursement_ids": [],
+      "property_id": "PROP-B",
+      "raw_distributable_surplus": "1802.45",
+      "required_reserve": "500.00",
+      "trace_refs": [
+        "T00040",
+        "T00056",
+        "T00057",
+        "T00058",
+        "T00066"
+      ],
+      "trust_account_id": "TRUST-OP-01",
+      "unpaid_bill_ids": [],
+      "unrestricted_available_before_reserve": "2302.45",
+      "variance": "0.00",
+      "verified_paid_vendor_expenses": "0.00",
+      "verified_settled_owner_receipts": "2300.00",
+      "verified_settled_rent": "2300.00"
+    },
+    {
+      "buildium_fee_gst": "7.50",
+      "buildium_mgmt_fee": "150.00",
+      "buildium_placement_fee": "0.00",
+      "buildium_proposed_amount": "1918.20",
+      "carveout_rows": [
+        {
+          "amount": "24.30",
+          "liability_id": "INT-TEN-C1",
+          "type": "RTA_INTEREST"
+        }
+      ],
+      "current_period_prior_disbursements": "1000.00",
+      "discrepancies": [
+        "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20"
+      ],
+      "eligibility": "BLOCKED",
+      "explanation": {
+        "approval_boundary": "Eligibility for human review is not financial approval. This demonstration cannot approve, release, or pay a disbursement.",
+        "eligibility": "BLOCKED",
+        "eligible_for_human_review": false,
+        "failed_control_ids": [
+          "C-08A"
+        ],
+        "financially_approved": false,
+        "headline": "The adjusted bank balance, the trust register, and the client balances do not agree.",
+        "reasons": [
+          {
+            "engine_message": "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20",
+            "kind": "blocked",
+            "plain": "The adjusted bank balance, the trust register, and the client balances do not agree.",
+            "rank": 16
+          }
+        ],
+        "status_label": "Blocked",
+        "status_summary": "This disbursement is blocked. It is not eligible for human review until the issues below are resolved. Nothing in this demonstration can approve or pay it."
+      },
+      "failed_control_ids": [
+        "C-08A"
+      ],
+      "fee_gst": "7.50",
+      "fees_already_posted_to_ledger": true,
+      "independent_eligible_disbursement": "1918.20",
+      "independently_calculated_fees_and_gst": "157.50",
+      "investigation_items": [],
+      "management_fee": "150.00",
+      "missing_evidence": [],
+      "opening_unrestricted_owner_balance": "2000.00",
+      "other_authorized_deductions": "0.00",
+      "outstanding_unpaid_obligations": "0.00",
+      "owner_borne_restricted_carveouts": "24.30",
+      "owner_id": "OWN-C",
+      "paid_bill_ids": [
+        "BILL-LAND-C"
+      ],
+      "placement_fee": "0.00",
+      "post_draw_unrestricted": "500.00",
+      "pre_draw_principal": "2418.20",
+      "prior_disbursement_ids": [
+        "DISB-C"
+      ],
+      "property_id": "PROP-C",
+      "raw_distributable_surplus": "1918.20",
+      "required_reserve": "500.00",
+      "trace_refs": [
+        "T00041",
+        "T00059",
+        "T00060",
+        "T00061",
+        "T00067"
+      ],
+      "trust_account_id": "TRUST-OP-01",
+      "unpaid_bill_ids": [],
+      "unrestricted_available_before_reserve": "2418.20",
+      "variance": "0.00",
+      "verified_paid_vendor_expenses": "200.00",
+      "verified_settled_owner_receipts": "1800.00",
+      "verified_settled_rent": "1800.00"
+    },
+    {
+      "buildium_fee_gst": "10.00",
+      "buildium_mgmt_fee": "200.00",
+      "buildium_placement_fee": "0.00",
+      "buildium_proposed_amount": "1511.65",
+      "carveout_rows": [
+        {
+          "amount": "28.35",
+          "liability_id": "INT-TEN-D1",
+          "type": "RTA_INTEREST"
+        }
+      ],
+      "current_period_prior_disbursements": "0.00",
+      "discrepancies": [
+        "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20"
+      ],
+      "eligibility": "BLOCKED",
+      "explanation": {
+        "approval_boundary": "Eligibility for human review is not financial approval. This demonstration cannot approve, release, or pay a disbursement.",
+        "eligibility": "BLOCKED",
+        "eligible_for_human_review": false,
+        "failed_control_ids": [
+          "C-08A"
+        ],
+        "financially_approved": false,
+        "headline": "The adjusted bank balance, the trust register, and the client balances do not agree.",
+        "reasons": [
+          {
+            "engine_message": "three-way recon failed: leg1 19563.20 leg2 17763.20 leg3 17763.20",
+            "kind": "blocked",
+            "plain": "The adjusted bank balance, the trust register, and the client balances do not agree.",
+            "rank": 16
+          }
+        ],
+        "status_label": "Blocked",
+        "status_summary": "This disbursement is blocked. It is not eligible for human review until the issues below are resolved. Nothing in this demonstration can approve or pay it."
+      },
+      "failed_control_ids": [
+        "C-08A"
+      ],
+      "fee_gst": "10.00",
+      "fees_already_posted_to_ledger": true,
+      "independent_eligible_disbursement": "1511.65",
+      "independently_calculated_fees_and_gst": "210.00",
+      "investigation_items": [],
+      "management_fee": "200.00",
+      "missing_evidence": [],
+      "opening_unrestricted_owner_balance": "1200.00",
+      "other_authorized_deductions": "0.00",
+      "outstanding_unpaid_obligations": "600.00",
+      "owner_borne_restricted_carveouts": "28.35",
+      "owner_id": "OWN-D",
+      "paid_bill_ids": [
+        "BILL-D-PLUMB"
+      ],
+      "placement_fee": "0.00",
+      "post_draw_unrestricted": "500.00",
+      "pre_draw_principal": "2611.65",
+      "prior_disbursement_ids": [],
+      "property_id": "PROP-D",
+      "raw_distributable_surplus": "1511.65",
+      "required_reserve": "500.00",
+      "trace_refs": [
+        "T00042",
+        "T00062",
+        "T00063",
+        "T00064",
+        "T00068"
+      ],
+      "trust_account_id": "TRUST-OP-01",
+      "unpaid_bill_ids": [
+        "BILL-D-ELEC"
+      ],
+      "unrestricted_available_before_reserve": "2011.65",
+      "variance": "0.00",
+      "verified_paid_vendor_expenses": "450.00",
+      "verified_settled_owner_receipts": "2100.00",
+      "verified_settled_rent": "2100.00"
+    }
+  ],
+  "period_end": "2026-11-30",
+  "period_start": "2026-11-01",
+  "pooled_available_funds": {
+    "TRUST-OP-01": {
+      "approved_unpaid_vendor_bills": "600.00",
+      "available_balance": "19563.20",
+      "closing_balance": "19563.20",
+      "cutoff": "2026-11-30",
+      "distributable_available": "19563.20",
+      "ok": true,
+      "outstanding_unpaid_cheques_and_efts": "0.00",
+      "pending_credits": "0.00",
+      "pending_debits": "0.00",
+      "pooled_available_surplus": "3800.00",
+      "proposed_owner_draws": "9822.80",
+      "restricted_deposits_held": "5340.40",
+      "unidentified_suspense_held": "0.00"
+    }
+  },
+  "run_id": "9658090ac62026adf25730333ac0309e",
+  "scenario": {
+    "featured": false,
+    "scenario_id": "S03_unrecorded_unidentified",
+    "summary": "An unidentified bank credit is not recorded.",
+    "theme": "blocked",
+    "title": "Unrecorded unidentified receipt"
+  },
+  "scenario_id": "S03_unrecorded_unidentified",
+  "stage_a_failures": [],
+  "status_labels": {
+    "OWN-A": "Blocked",
+    "OWN-B": "Blocked",
+    "OWN-C": "Blocked",
+    "OWN-D": "Blocked"
+  },
+  "synthetic_data": true,
+  "three_way_reconciliation": {
+    "TRUST-OP-01": {
+      "account_id": "TRUST-OP-01",
+      "allocation_issues": [],
+      "cutoff": "2026-11-30",
+      "leg1_adjusted_bank": "19563.20",
+      "leg1_components": {
+        "bmo_closing_balance": "19563.20",
+        "deposits_in_transit": "0.00",
+        "dit_items": [],
+        "outstanding_items": [],
+        "outstanding_payments": "0.00",
+        "source": "bmo_export_meta.json closing_balance plus substantiated Buildium in-transit/outstanding entries"
+      },
+      "leg2_register": "17763.20",
+      "leg2_source": "buildium_trust_register_summary.csv",
+      "leg3_principal_sum": "17763.20",
+      "leg3_source": "buildium_principal_balances.csv",
+      "legs_agree": false,
+      "recomputation": {
+        "message": "recomputation agrees",
+        "ok": true,
+        "owner_ids": [],
+        "recomputed_sum": "17763.20",
+        "register_agrees": true,
+        "rows": [
+          {
+            "agrees": true,
+            "movement": "3590.50",
+            "opening": "1500.00",
+            "principal_id": "OWN-A",
+            "principal_type": "OWNER",
+            "recomputed_closing": "5090.50",
+            "reported_closing": "5090.50"
+          },
+          {
+            "agrees": true,
+            "movement": "1502.45",
+            "opening": "800.00",
+            "principal_id": "OWN-B",
+            "principal_type": "OWNER",
+            "recomputed_closing": "2302.45",
+            "reported_closing": "2302.45"
+          },
+          {
+            "agrees": true,
+            "movement": "418.20",
+            "opening": "2000.00",
+            "principal_id": "OWN-C",
+            "principal_type": "OWNER",
+            "recomputed_closing": "2418.20",
+            "reported_closing": "2418.20"
+          },
+          {
+            "agrees": true,
+            "movement": "1411.65",
+            "opening": "1200.00",
+            "principal_id": "OWN-D",
+            "principal_type": "OWNER",
+            "recomputed_closing": "2611.65",
+            "reported_closing": "2611.65"
+          },
+          {
+            "agrees": true,
+            "movement": "29.70",
+            "opening": "1100.00",
+            "principal_id": "TEN-A1",
+            "principal_type": "TENANT_DEPOSIT",
+            "recomputed_closing": "1129.70",
+            "reported_closing": "1129.70"
+          },
+          {
+            "agrees": true,
+            "movement": "27.00",
+            "opening": "1000.00",
+            "principal_id": "TEN-A2",
+            "principal_type": "TENANT_DEPOSIT",
+            "recomputed_closing": "1027.00",
+            "reported_closing": "1027.00"
+          },
+          {
+            "agrees": true,
+            "movement": "31.05",
+            "opening": "1150.00",
+            "principal_id": "TEN-B1",
+            "principal_type": "TENANT_DEPOSIT",
+            "recomputed_closing": "1181.05",
+            "reported_closing": "1181.05"
+          },
+          {
+            "agrees": true,
+            "movement": "24.30",
+            "opening": "900.00",
+            "principal_id": "TEN-C1",
+            "principal_type": "TENANT_DEPOSIT",
+            "recomputed_closing": "924.30",
+            "reported_closing": "924.30"
+          },
+          {
+            "agrees": true,
+            "movement": "28.35",
+            "opening": "1050.00",
+            "principal_id": "TEN-D1",
+            "principal_type": "TENANT_DEPOSIT",
+            "recomputed_closing": "1078.35",
+            "reported_closing": "1078.35"
+          }
+        ]
+      }
+    }
+  },
+  "verification_cutoff_date": "2026-11-30"
+}

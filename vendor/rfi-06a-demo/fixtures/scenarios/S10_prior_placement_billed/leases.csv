@@ -1,0 +1,6 @@
+lease_id,property_id,unit_id,tenant_id,tenant_name,alternate_payers,monthly_rent,lease_start,lease_end,is_new_placement_this_period,prior_placement_billed
+LEASE-A1,PROP-A,UNIT-A1,TEN-A1,Tenant Avery,,2200.00,2026-01-01,2026-12-31,false,false
+LEASE-A2,PROP-A,UNIT-A2,TEN-A2,Tenant Blair,,2000.00,2026-01-01,2026-12-31,false,false
+LEASE-B1,PROP-B,UNIT-B1,TEN-B1,Tenant Casey,,2300.00,2026-01-01,2026-12-31,true,true
+LEASE-C1,PROP-C,UNIT-C1,TEN-C1,Tenant Drew,,1800.00,2026-01-01,2026-12-31,false,false
+LEASE-D1,PROP-D,UNIT-D1,TEN-D1,Tenant Ellis,,2100.00,2026-01-01,2026-12-31,false,false

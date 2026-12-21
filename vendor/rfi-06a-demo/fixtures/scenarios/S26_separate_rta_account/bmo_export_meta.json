@@ -1,0 +1,26 @@
+[
+  {
+    "export_id": "EXP-OP-01",
+    "account_id": "TRUST-OP-01",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "generated_at": "2026-12-02T08:00:00-08:00",
+    "source_filename": "bmo_transactions.csv",
+    "opening_balance": "5500.00",
+    "closing_balance": "12422.80",
+    "available_balance": "12422.80",
+    "file_sha256": "6b90322e71928ce66bda35e9b03d325ebe2ca04f917cf8003e8e413cea027f14"
+  },
+  {
+    "export_id": "EXP-RTA-01",
+    "account_id": "TRUST-RTA-01",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "generated_at": "2026-12-02T08:00:00-08:00",
+    "source_filename": "bmo_transactions.csv",
+    "opening_balance": "5200.00",
+    "closing_balance": "5340.40",
+    "available_balance": "5340.40",
+    "file_sha256": "6b90322e71928ce66bda35e9b03d325ebe2ca04f917cf8003e8e413cea027f14"
+  }
+]

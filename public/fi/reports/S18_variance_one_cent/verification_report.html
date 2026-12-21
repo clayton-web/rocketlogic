@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Consolidated Owner Disbursement Review</title></head><body>
+# Consolidated Owner Disbursement Review<br>
+<br>
+Specification: RFI-03 v1.1 / RFI-04 prototype<br>
+Verification cutoff: 2026-11-30<br>
+Period: 2026-11-01 to 2026-11-30<br>
+As of: 2026-12-02T10:00:00-08:00<br>
+<br>
+Human action only. This package does not initiate payment.<br>
+<br>
+## 1. Eligible for Human Review<br>
+<br>
+| Owner | Property | Buildium proposed | Independent eligible | Variance | Failed controls |<br>
+| --- | --- | ---: | ---: | ---: | --- |<br>
+| OWN-B | PROP-B | 1802.45 | 1802.45 | 0.00 | — |<br>
+| OWN-C | PROP-C | 1918.20 | 1918.20 | 0.00 | — |<br>
+| OWN-D | PROP-D | 1511.65 | 1511.65 | 0.00 | — |<br>
+<br>
+<br>
+## 2. No Disbursement Required<br>
+<br>
+None.<br>
+<br>
+## 3. Needs Investigation<br>
+<br>
+None.<br>
+<br>
+## 4. Blocked<br>
+<br>
+| Owner | Property | Buildium proposed | Independent eligible | Variance | Failed controls |<br>
+| --- | --- | ---: | ---: | ---: | --- |<br>
+| OWN-A | PROP-A | 4590.51 | 4590.50 | 0.01 | C-14, C-15 |<br>
+<br>
+- OWN-A / PROP-A:<br>
+  - draw variance 0.01 exceeds tolerance 0.00<br>
+  - post-draw unrestricted cash 499.99 breaches reserve 500.00 or is negative<br>
+<br>
+## Three-Way Reconciliation Proofs<br>
+<br>
+### TRUST-OP-01<br>
+<br>
+- Cutoff: 2026-11-30<br>
+- Leg 1 adjusted bank (BMO closing + deposits in transit − outstanding payments): 17763.20<br>
+- Leg 2 reported trust-register balance: 17763.20<br>
+- Leg 3 sum of reported principal balances: 17763.20<br>
+- Legs agree: yes<br>
+- Fourth check recomputed principal sum: 17763.20 (register agrees; recomputation passed)<br>
+<br>
+## Pooled Available Funds Proofs<br>
+<br>
+### TRUST-OP-01<br>
+<br>
+- BMO available balance: 17763.20<br>
+- Restricted deposits held in account: 5340.40<br>
+- Unidentified suspense held: 0.00<br>
+- Outstanding unpaid cheques and EFTs: 0.00<br>
+- Approved unpaid vendor bills: 600.00<br>
+- Proposed owner draws: 9822.81<br>
+- Pooled available surplus: 1999.99<br>
+<br>
+## E-Transfer Triage Queue<br>
+<br>
+| Bank transaction | Amount | Sender | State | Detail |<br>
+| --- | ---: | --- | --- | --- |<br>
+| BMO-B1 | 2300.00 | Tenant Casey | ALREADY_RECORDED_MATCHED | matched to Buildium |<br>
+| BMO-D1 | 2100.00 | Tenant Ellis | ALREADY_RECORDED_MATCHED | matched to Buildium |<br>
+<br>
+## Banking Evidence<br>
+<br>
+- TRUST-OP-01: coverage ok, cutoff ok, freshness ok, closing 17763.20, available 17763.20
+</body></html>
