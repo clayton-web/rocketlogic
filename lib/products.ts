@@ -29,6 +29,12 @@ export const products: Product[] = [
     href: "/fi",
   },
   {
+    id: "rocket-core",
+    name: "Rocket Core",
+    status: "live",
+    href: "/core",
+  },
+  {
     id: "maintenance-triage",
     name: "Rocket Maintenance Triage",
     status: "coming-soon",

@@ -54,7 +54,8 @@ which owns `rocketlogic.ca` / `www.rocketlogic.ca`.
 
 Do **not** deploy the inspection or PM Dashboard apps into `rocketlogic`.
 Those apps deploy to `rocket-inspection-app` and `rocket-pm-dashboard-app`; this site
-proxies `/inspection/*` and `/dashboard/*` via `vercel.json` rewrites.
+proxies `/inspection/*` and `/dashboard/*` via `vercel.json` rewrites. Rocket Core
+deploys to `rocket-communicator-web`; this site proxies `/core/*` the same way.
 
 See [docs/deployment-ownership.md](./docs/deployment-ownership.md).
 
