@@ -13,6 +13,16 @@
       "source": "/inspections",
       "destination": "/inspection/inspections",
       "permanent": true
+    },
+    {
+      "source": "/fi",
+      "destination": "/recon",
+      "permanent": true
+    },
+    {
+      "source": "/fi/:path*",
+      "destination": "/recon/:path*",
+      "permanent": true
     }
   ],
   "rewrites": [

@@ -13,7 +13,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 VENDOR_ROOT = REPO_ROOT / "vendor" / "rfi-06a-demo"
 SCENARIOS_ROOT = VENDOR_ROOT / "fixtures" / "scenarios"
 RUNS_ROOT = REPO_ROOT / "lib" / "fi" / "generated" / "runs"
-REPORTS_ROOT = REPO_ROOT / "public" / "fi" / "reports"
+REPORTS_ROOT = REPO_ROOT / "public" / "recon" / "reports"
 CATALOG_PATH = REPO_ROOT / "lib" / "fi" / "generated" / "catalog.json"
 
 REPORT_FILES = [

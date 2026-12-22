@@ -21,7 +21,7 @@ SRC_ROOT = VENDOR_ROOT / "src"
 SCENARIOS_ROOT = VENDOR_ROOT / "fixtures" / "scenarios"
 GENERATED_ROOT = REPO_ROOT / "lib" / "fi" / "generated"
 RUNS_ROOT = GENERATED_ROOT / "runs"
-REPORTS_ROOT = REPO_ROOT / "public" / "fi" / "reports"
+REPORTS_ROOT = REPO_ROOT / "public" / "recon" / "reports"
 
 sys.path.insert(0, str(SRC_ROOT))
 

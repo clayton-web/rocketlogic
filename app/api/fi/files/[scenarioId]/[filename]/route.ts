@@ -27,7 +27,7 @@ export async function GET(request: NextRequest, context: RouteContext) {
     const { scenarioId, filename } = await context.params;
     const scenario = validateScenarioId(scenarioId);
     const name = validateDownloadName(filename);
-    const reportsRoot = path.resolve(process.cwd(), "public", "fi", "reports");
+    const reportsRoot = path.resolve(process.cwd(), "public", "recon", "reports");
     const filePath = path.resolve(reportsRoot, scenario, name);
     if (!filePath.startsWith(reportsRoot + path.sep)) {
       return NextResponse.json(
