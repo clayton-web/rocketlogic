@@ -34,19 +34,19 @@ export function ProductIntroduction() {
       <section className="border-b border-rl-border">
         <Container className="py-16 md:py-24">
           <p className="text-sm font-medium tracking-[0.14em] text-rl-text-subtle">
-            Rocket fi
+            Rocket Recon
           </p>
           <h1 className="mt-4 max-w-[18ch] text-3xl font-semibold tracking-tight text-rl-text sm:text-4xl md:text-5xl">
             Independent verification of proposed owner disbursements
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-rl-text-muted md:text-lg">
-            Rocket fi is the commercial name of Rocket Financial Integrity. It is
+            Rocket Recon is the commercial name of Rocket Financial Integrity. It is
             an independent, software-first bookkeeping verification and financial
             control product for a British Columbia real estate brokerage and
             property management business.
           </p>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-rl-text-muted">
-            The accounting package proposes a disbursement. Rocket fi
+            The accounting package proposes a disbursement. Rocket Recon
             independently recalculates the amount from bank evidence and the
             books, then shows whether the proposal is ready for a person to
             review. Human authority is retained. Buildium remains the ledger,
@@ -56,7 +56,7 @@ export function ProductIntroduction() {
             The demonstration on this page displays precomputed verification
             results. The validated verification engine was run ahead of time for
             each bundled synthetic scenario, and the page displays those stored
-            results. Rocket fi cannot approve, release, or execute payments.
+            results. Rocket Recon cannot approve, release, or execute payments.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href="#demonstration">Open the demonstration</Button>
@@ -70,10 +70,10 @@ export function ProductIntroduction() {
       <section id="how-it-works" className="scroll-mt-20 border-b border-rl-border">
         <Container className="py-16 md:py-20">
           <h2 className="text-sm font-medium tracking-[0.14em] text-rl-text-subtle">
-            What Rocket fi checks
+            What Rocket Recon checks
           </h2>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-rl-text-muted">
-            Rocket fi performs three-way trust reconciliation of the bank, the
+            Rocket Recon performs three-way trust reconciliation of the bank, the
             trust register, and client balances. It then compares each proposed
             owner disbursement with an independent calculation and the supporting
             evidence.
@@ -107,7 +107,7 @@ export function ProductIntroduction() {
                 Verification, not payment
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-rl-text-muted">
-                Rocket fi verifies proposed transactions. It cannot approve,
+                Rocket Recon verifies proposed transactions. It cannot approve,
                 release, or execute payments. A result of ready for human review
                 is not financial approval.
               </p>
@@ -117,7 +117,7 @@ export function ProductIntroduction() {
                 Buildium remains the ledger
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-rl-text-muted">
-                Buildium remains the system of record. Rocket fi does not replace
+                Buildium remains the system of record. Rocket Recon does not replace
                 the ledger, and this preview is not connected to live Buildium
                 or banking systems.
               </p>
