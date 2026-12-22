@@ -125,10 +125,11 @@ export function DemoApp() {
           Owner disbursement verification
         </h2>
         <p className="mt-4 max-w-3xl text-base leading-relaxed text-rl-text-muted">
-          Select a bundled synthetic scenario, run independent verification, and
-          review figures, exceptions, and evidence. The demonstration displays
-          the validated engine results. It does not recalculate draws, approve
-          payments, or connect to live systems.
+          Select a bundled synthetic scenario and review the stored verification
+          result. The validated verification engine was run ahead of time for
+          each scenario, and this page displays those precomputed results. It
+          does not recalculate draws, approve payments, or connect to live
+          systems. RocketFI cannot approve, release, or execute payments.
         </p>
 
         <ol className="mt-6 grid gap-3 text-sm text-rl-text-muted md:grid-cols-3">
@@ -136,7 +137,7 @@ export function DemoApp() {
             1. Select a synthetic scenario
           </li>
           <li className="rounded-xl border border-rl-border bg-rl-surface px-4 py-3">
-            2. Run independent verification
+            2. Show the precomputed result
           </li>
           <li className="rounded-xl border border-rl-border bg-rl-surface px-4 py-3">
             3. Review figures, exceptions, and evidence
@@ -184,14 +185,18 @@ export function DemoApp() {
                   Select a scenario to begin
                 </h3>
                 <p className="mt-3 text-sm leading-relaxed text-rl-text-muted">
-                  Each case uses the existing verification engine. The
-                  demonstration displays those results. It does not recalculate
-                  draws, approve payments, or connect to live systems.
+                  Each case was verified ahead of time by the validated engine.
+                  This page displays those stored results. It does not
+                  recalculate draws, approve payments, or connect to live
+                  systems.
                 </p>
                 <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-rl-text-muted">
                   <li>Proposed amount versus independently calculated disbursement</li>
                   <li>Three-way reconciliation of bank, register, and client balances</li>
-                  <li>Available cash and restricted tenant funds</li>
+                  <li>
+                    Bank balances, with restricted tenant funds shown separately
+                    and not treated as distributable
+                  </li>
                   <li>Plain-language reasons when a disbursement is blocked or needs investigation</li>
                 </ul>
               </Panel>
@@ -214,11 +219,13 @@ export function DemoApp() {
                     onClick={runVerification}
                     className="inline-flex min-h-11 items-center justify-center rounded-full bg-rl-red px-6 text-sm font-semibold text-white transition-colors hover:bg-rl-red-hover"
                   >
-                    Run independent verification
+                    Show precomputed result
                   </button>
                   <span className="text-sm text-rl-text-muted">
-                    Uses the existing verification engine. Results are not
-                    recalculated in this screen.
+                    The validated verification engine was run ahead of time for
+                    this bundled synthetic scenario. This page displays that
+                    stored result. It cannot approve, release, or execute
+                    payments.
                   </span>
                 </div>
               </Panel>
@@ -227,12 +234,12 @@ export function DemoApp() {
             {view === "loading" ? (
               <Panel>
                 <h3 className="text-xl font-semibold text-rl-text">
-                  Running independent verification…
+                  Loading the stored verification result…
                 </h3>
                 <p className="mt-3 text-sm text-rl-text-muted">
-                  The validated engine results for this synthetic scenario are
-                  being loaded. Bank evidence, books, fees, restricted funds, and
-                  proposed draws were checked in advance.
+                  The validated verification engine was run ahead of time for
+                  this synthetic scenario. The page is displaying that stored
+                  result.
                 </p>
               </Panel>
             ) : null}
@@ -462,11 +469,11 @@ function Results({
 
       <Panel>
         <h3 className="text-lg font-semibold text-rl-text">
-          Available funds and restricted funds
+          Bank balances and restricted funds
         </h3>
         <p className="mt-2 text-sm text-rl-text-muted">
-          Restricted tenant deposits stay ring-fenced. They are not treated as
-          cash available for owner disbursement.
+          Restricted tenant deposits are not distributable. They stay
+          ring-fenced and are not treated as cash that can be paid to an owner.
         </p>
         <div className="mt-4 grid gap-4 md:grid-cols-2">
           {Object.entries(run.pooled_available_funds).map(([accountId, proof]) => (
@@ -475,13 +482,16 @@ function Results({
               className="rounded-xl border border-rl-border bg-rl-bg p-4"
             >
               <h4 className="font-semibold text-rl-text">{accountId}</h4>
-              <KeyValue label="Bank available" value={money(proof.available_balance)} />
               <KeyValue
-                label="Distributable available"
+                label="Reported bank available balance (includes restricted funds)"
+                value={money(proof.available_balance)}
+              />
+              <KeyValue
+                label="Bank available balance used in this check (includes restricted funds)"
                 value={money(proof.distributable_available)}
               />
               <KeyValue
-                label="Restricted deposits held"
+                label="Restricted deposits held (not distributable)"
                 value={money(proof.restricted_deposits_held)}
               />
               <KeyValue
@@ -497,13 +507,13 @@ function Results({
                 value={money(proof.proposed_owner_draws)}
               />
               <KeyValue
-                label="Pooled surplus"
+                label="Surplus after restricted funds, holds, and proposed draws"
                 value={money(proof.pooled_available_surplus)}
               />
               <p className={proof.ok ? "mt-3 text-sm text-rl-success" : "mt-3 text-sm text-rl-red"}>
                 {proof.ok
-                  ? "Pooled cash covers the proposed draws. A client can still be blocked for an owner-level reason."
-                  : "Pooled cash is short"}
+                  ? "After restricted funds are set aside, the remaining cash covers the proposed draws. Restricted deposits are not included in that cash. A client can still be blocked for an owner-level reason."
+                  : "After restricted funds are set aside, the remaining cash does not cover the proposed draws."}
               </p>
             </article>
           ))}
@@ -520,7 +530,10 @@ function Results({
             >
               <h4 className="font-semibold text-rl-text">{accountId}</h4>
               <KeyValue label="Closing balance" value={money(status.closing_balance)} />
-              <KeyValue label="Available balance" value={money(status.available_balance)} />
+              <KeyValue
+                label="Bank available balance (includes restricted funds)"
+                value={money(status.available_balance)}
+              />
               <KeyValue label="Export generated" value={status.generated_at || "—"} />
               <KeyValue
                 label="Freshness"

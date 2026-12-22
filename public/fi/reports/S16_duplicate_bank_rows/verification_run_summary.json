@@ -271,7 +271,7 @@
     }
   },
   "prototype": "RFI-04",
-  "scenario_dir": "/workspace/vendor/rfi-06a-demo/fixtures/scenarios/S16_duplicate_bank_rows",
+  "scenario_dir": "fixtures/scenarios/S16_duplicate_bank_rows",
   "specification": "RFI-03 v1.1",
   "stage_a_failures": [
     {

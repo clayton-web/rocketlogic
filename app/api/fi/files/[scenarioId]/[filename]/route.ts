@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { NextRequest, NextResponse } from "next/server";
 import {
+  assertNotCrossSite,
   jsonError,
   validateDownloadName,
   validateScenarioId,
@@ -20,8 +21,9 @@ type RouteContext = {
   params: Promise<{ scenarioId: string; filename: string }>;
 };
 
-export async function GET(_request: NextRequest, context: RouteContext) {
+export async function GET(request: NextRequest, context: RouteContext) {
   try {
+    assertNotCrossSite(request);
     const { scenarioId, filename } = await context.params;
     const scenario = validateScenarioId(scenarioId);
     const name = validateDownloadName(filename);

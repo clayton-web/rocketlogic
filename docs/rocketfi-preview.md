@@ -21,4 +21,4 @@ python3 scripts/generate-fi-demo.py
 python3 scripts/validate-fi-demo.py
 ```
 
-The engine and its results must not be altered. Presentation copy in the original demonstration is preserved in the precomputed payloads.
+The engine and its results must not be altered. Presentation copy in the original demonstration is preserved in the precomputed payloads. Downloaded `verification_run_summary.json` files store `scenario_dir` as `fixtures/scenarios/<id>`.

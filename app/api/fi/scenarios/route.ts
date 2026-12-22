@@ -1,9 +1,13 @@
-import { NextResponse } from "next/server";
-import { getCatalog } from "@/lib/fi/access";
+import { NextRequest, NextResponse } from "next/server";
+import { assertNotCrossSite, getCatalog, jsonError } from "@/lib/fi/access";
 
-export const dynamic = "force-static";
-
-export function GET() {
+export function GET(request: NextRequest) {
+  try {
+    assertNotCrossSite(request);
+  } catch (error) {
+    const payload = jsonError(error);
+    return NextResponse.json(payload.body, { status: payload.status });
+  }
   return NextResponse.json(getCatalog(), {
     headers: {
       "Cache-Control": "no-store",

@@ -270,7 +270,7 @@
     }
   },
   "prototype": "RFI-04",
-  "scenario_dir": "/workspace/vendor/rfi-06a-demo/fixtures/scenarios/S25b_zero_draw_with_failure",
+  "scenario_dir": "fixtures/scenarios/S25b_zero_draw_with_failure",
   "specification": "RFI-03 v1.1",
   "stage_a_failures": [],
   "three_way_reconciliation": {

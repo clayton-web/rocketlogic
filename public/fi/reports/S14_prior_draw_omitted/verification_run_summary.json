@@ -270,7 +270,7 @@
     }
   },
   "prototype": "RFI-04",
-  "scenario_dir": "/workspace/vendor/rfi-06a-demo/fixtures/scenarios/S14_prior_draw_omitted",
+  "scenario_dir": "fixtures/scenarios/S14_prior_draw_omitted",
   "specification": "RFI-03 v1.1",
   "stage_a_failures": [],
   "three_way_reconciliation": {

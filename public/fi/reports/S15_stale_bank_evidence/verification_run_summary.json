@@ -270,7 +270,7 @@
     }
   },
   "prototype": "RFI-04",
-  "scenario_dir": "/workspace/vendor/rfi-06a-demo/fixtures/scenarios/S15_stale_bank_evidence",
+  "scenario_dir": "fixtures/scenarios/S15_stale_bank_evidence",
   "specification": "RFI-03 v1.1",
   "stage_a_failures": [
     {

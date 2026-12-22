@@ -302,7 +302,7 @@
     }
   },
   "prototype": "RFI-04",
-  "scenario_dir": "/workspace/vendor/rfi-06a-demo/fixtures/scenarios/S26_separate_rta_account",
+  "scenario_dir": "fixtures/scenarios/S26_separate_rta_account",
   "specification": "RFI-03 v1.1",
   "stage_a_failures": [],
   "three_way_reconciliation": {

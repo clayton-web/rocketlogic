@@ -106,7 +106,20 @@ def main() -> int:
                 cli_file = output_dir / name
                 if not generated.is_file():
                     fail(f"missing generated report {scenario_id}/{name}")
-                if generated.read_bytes() != cli_file.read_bytes():
+                if name == "verification_run_summary.json":
+                    served = json.loads(generated.read_text(encoding="utf-8"))
+                    cli_report = json.loads(cli_file.read_text(encoding="utf-8"))
+                    expected_dir = f"fixtures/scenarios/{scenario_id}"
+                    if served.get("scenario_dir") != expected_dir:
+                        fail(
+                            f"{scenario_id} scenario_dir {served.get('scenario_dir')!r} "
+                            f"!= {expected_dir!r}"
+                        )
+                    served.pop("scenario_dir", None)
+                    cli_report.pop("scenario_dir", None)
+                    if served != cli_report:
+                        fail(f"report mismatch {scenario_id}/{name} beyond scenario_dir")
+                elif generated.read_bytes() != cli_file.read_bytes():
                     fail(f"report mismatch {scenario_id}/{name}")
 
         print(f"ok {scenario_id}")

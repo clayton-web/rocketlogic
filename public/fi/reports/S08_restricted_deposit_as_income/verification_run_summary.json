@@ -270,7 +270,7 @@
     }
   },
   "prototype": "RFI-04",
-  "scenario_dir": "/workspace/vendor/rfi-06a-demo/fixtures/scenarios/S08_restricted_deposit_as_income",
+  "scenario_dir": "fixtures/scenarios/S08_restricted_deposit_as_income",
   "specification": "RFI-03 v1.1",
   "stage_a_failures": [],
   "three_way_reconciliation": {

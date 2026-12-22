@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -84,6 +85,7 @@ def main() -> int:
         result = run_verification(scenario_dir)
         report_dir = REPORTS_ROOT / scenario_id
         paths = write_outputs(result, report_dir)
+        normalize_report_scenario_dir(report_dir, scenario_id)
         payload = present_run(
             run_id=stable_run_id(scenario_id),
             scenario_id=scenario_id,
@@ -104,6 +106,22 @@ def main() -> int:
     write_loader(scenario_ids)
     print(f"wrote {len(scenario_ids)} scenarios")
     return 0
+
+
+def normalize_report_scenario_dir(report_dir: Path, scenario_id: str) -> None:
+    """Store the package-relative scenario path, not a build-machine path."""
+    path = report_dir / "verification_run_summary.json"
+    relative = f"fixtures/scenarios/{scenario_id}"
+    text = path.read_text(encoding="utf-8")
+    updated, count = re.subn(
+        r'("scenario_dir": ")[^"]+(")',
+        rf"\1{relative}\2",
+        text,
+        count=1,
+    )
+    if count != 1:
+        raise SystemExit(f"scenario_dir not found in {path}")
+    path.write_text(updated, encoding="utf-8")
 
 
 def write_loader(scenario_ids: list[str]) -> None:

@@ -1,10 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
-import { FiInputError, getRun, jsonError } from "@/lib/fi/access";
+import { assertNotCrossSite, FiInputError, getRun, jsonError } from "@/lib/fi/access";
 
 const MAX_BODY_BYTES = 16_384;
 
 export async function POST(request: NextRequest) {
   try {
+    assertNotCrossSite(request);
     const contentType = (request.headers.get("content-type") || "")
       .split(";")[0]
       .trim()

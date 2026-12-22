@@ -52,6 +52,12 @@ export function ProductIntroduction() {
             review. Human authority is retained. Buildium remains the ledger,
             and payments stay manual.
           </p>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-rl-text-muted">
+            The demonstration on this page displays precomputed verification
+            results. The validated verification engine was run ahead of time for
+            each bundled synthetic scenario, and the page displays those stored
+            results. RocketFI cannot approve, release, or execute payments.
+          </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href="#demonstration">Open the demonstration</Button>
             <Button href="#how-it-works" variant="secondary">
@@ -121,9 +127,11 @@ export function ProductIntroduction() {
                 Isolated demonstration
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-rl-text-muted">
-                The public demonstration uses bundled synthetic scenarios only.
-                It has no banking access, no financial-record uploads, and no
-                connection to Rocket Core or live financial systems.
+                The public demonstration displays precomputed results for bundled
+                synthetic scenarios only. The validated engine was run ahead of
+                time, and this page shows those stored results. It has no
+                banking access, no financial-record uploads, and no connection
+                to Rocket Core or live financial systems.
               </p>
             </article>
           </div>
