@@ -118,8 +118,8 @@ export function DemoApp() {
   return (
     <section id="demonstration" className="scroll-mt-20">
       <div className="mx-auto w-full max-w-[1280px] px-4 py-16 md:px-8 md:py-20">
-        <p className="text-sm font-medium uppercase tracking-[0.14em] text-rl-text-subtle">
-          RocketFI demonstration
+        <p className="text-sm font-medium tracking-[0.14em] text-rl-text-subtle">
+          Rocket fi demonstration
         </p>
         <h2 className="mt-3 text-3xl font-semibold tracking-tight text-rl-text">
           Owner disbursement verification
@@ -129,7 +129,7 @@ export function DemoApp() {
           result. The validated verification engine was run ahead of time for
           each scenario, and this page displays those precomputed results. It
           does not recalculate draws, approve payments, or connect to live
-          systems. RocketFI cannot approve, release, or execute payments.
+          systems. Rocket fi cannot approve, release, or execute payments.
         </p>
 
         <ol className="mt-6 grid gap-3 text-sm text-rl-text-muted md:grid-cols-3">

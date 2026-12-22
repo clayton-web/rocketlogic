@@ -4,9 +4,19 @@ import { ProductIntroduction } from "@/components/fi/ProductIntroduction";
 import { SyntheticNotice } from "@/components/fi/SyntheticNotice";
 
 export const metadata: Metadata = {
-  title: "RocketFI",
+  title: "Rocket fi",
   description:
-    "RocketFI independently verifies proposed owner disbursements. The public demonstration uses synthetic data only and cannot approve or execute payments.",
+    "Rocket fi independently verifies proposed owner disbursements. The public demonstration uses synthetic data only and cannot approve or execute payments.",
+  openGraph: {
+    title: "Rocket fi",
+    description:
+      "Rocket fi independently verifies proposed owner disbursements. The public demonstration uses synthetic data only and cannot approve or execute payments.",
+  },
+  twitter: {
+    title: "Rocket fi",
+    description:
+      "Rocket fi independently verifies proposed owner disbursements. The public demonstration uses synthetic data only and cannot approve or execute payments.",
+  },
 };
 
 export default function RocketFiPage() {

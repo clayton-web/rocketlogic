@@ -24,7 +24,7 @@ export const products: Product[] = [
   },
   {
     id: "rocketfi",
-    name: "RocketFI",
+    name: "Rocket fi",
     status: "live",
     href: "/fi",
   },
