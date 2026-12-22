@@ -1,0 +1,388 @@
+{
+  "as_of_timestamp": "2026-12-02T10:00:00-08:00",
+  "banking_status": {
+    "TRUST-OP-01": {
+      "available_balance": "17780.00",
+      "available_balance_present": true,
+      "closing_balance": "17780.00",
+      "coverage_ok": true,
+      "credits": "10400.00",
+      "cutoff_ok": true,
+      "debits": "3320.00",
+      "elapsed_business_hours": "2.0000",
+      "freshness_ok": true,
+      "generated_at": "2026-12-02T08:00:00-08:00",
+      "math_ok": true,
+      "ok": true,
+      "opening_balance": "10700.00",
+      "period_end": "2026-11-30",
+      "period_start": "2026-11-01"
+    }
+  },
+  "eligibility_counts": {
+    "BLOCKED": 1,
+    "ELIGIBLE_FOR_HUMAN_REVIEW": 3,
+    "NEEDS_INVESTIGATION": 0,
+    "NO_DISBURSEMENT_REQUIRED": 0
+  },
+  "etransfer_triage": [
+    {
+      "amount": "2300.00",
+      "bank_tx_id": "BMO-B1",
+      "counterparty_name": "Tenant Casey",
+      "detail": "matched to Buildium",
+      "matched_entry_ids": [
+        "RCPT-B1"
+      ],
+      "memo": "REF-B1",
+      "owner_ids": [
+        "OWN-B"
+      ],
+      "proposed_entry": null,
+      "recorded_in_suspense": false,
+      "state": "ALREADY_RECORDED_MATCHED"
+    },
+    {
+      "amount": "2100.00",
+      "bank_tx_id": "BMO-D1",
+      "counterparty_name": "Tenant Ellis",
+      "detail": "matched to Buildium",
+      "matched_entry_ids": [
+        "RCPT-D1"
+      ],
+      "memo": "REF-D1",
+      "owner_ids": [
+        "OWN-D"
+      ],
+      "proposed_entry": null,
+      "recorded_in_suspense": false,
+      "state": "ALREADY_RECORDED_MATCHED"
+    }
+  ],
+  "input_sha256": {
+    "bmo_export_meta.json": "145e2440636d6b86f18940ae7742b087e555a982d3d3bfd55e03c67bbc399744",
+    "bmo_transactions.csv": "9948e5d45e262b74623990c84a752ea77f5169cb06da879b00d5634b996ed5bc",
+    "buildium_ledger.csv": "f0a65748b929e2ce77000f8bc1ca7080f887257fdc587bf744014c503aa69638",
+    "buildium_principal_balances.csv": "092eff4a6107595545006ebd29f63fd49e8526846ece31239a3fab5a56298a65",
+    "buildium_proposed_draws.csv": "c089a68e214f5b768215781d7099b458a02dc36885002f66d30cec83363e933c",
+    "buildium_trust_register_summary.csv": "03c5c02226c0a9a23313a2f43e10caedd863f07adbb8f74edda93a95957115d1",
+    "leases.csv": "0edebb0d648a774ae5573e6b81ca9e4e9c884abe2c8c400108762d25ccbb3215",
+    "owners_properties.csv": "34cf2deb98b809cdf4dc02e8fb5ab3fa23298959218d03a87fed21a196615297",
+    "policy.json": "245cfa553eca4597555b4d2796fadd1c6e66ada662c3ead46a31dab8b25c78be",
+    "restricted_liabilities.csv": "340936bd29492db96d8fd70060de3647bd9943a7510d8cc5b9ac259485891c06",
+    "trust_accounts.csv": "2964948f5c9d30cf30f581228879b47fcd88c3afa2c6cdbe5028826cd0890e20",
+    "vendor_bills.csv": "e88dac8f4b8fa9fcc7ad63cd0b2244df62700d3e7186703ad2b3a5f5911cd65d"
+  },
+  "matching": {
+    "ambiguous": [],
+    "batch_variances": [],
+    "matches": [
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "2200.00",
+        "bank_tx_id": "BMO-A1",
+        "batch_id": "",
+        "entry_ids": [
+          "RCPT-A1"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "2000.00",
+        "bank_tx_id": "BMO-A2",
+        "batch_id": "",
+        "entry_ids": [
+          "RCPT-A2"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "2300.00",
+        "bank_tx_id": "BMO-B1",
+        "batch_id": "",
+        "entry_ids": [
+          "RCPT-B1"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "1800.00",
+        "bank_tx_id": "BMO-C1",
+        "batch_id": "",
+        "entry_ids": [
+          "RCPT-C1"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "2100.00",
+        "bank_tx_id": "BMO-D1",
+        "batch_id": "",
+        "entry_ids": [
+          "RCPT-D1"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "336.00",
+        "bank_tx_id": "BMO-FEE-A",
+        "batch_id": "",
+        "entry_ids": [
+          "FEE-A"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "241.50",
+        "bank_tx_id": "BMO-FEE-B",
+        "batch_id": "",
+        "entry_ids": [
+          "FEE-B"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "525.00",
+        "bank_tx_id": "BMO-PLC-B",
+        "batch_id": "",
+        "entry_ids": [
+          "PLC-B"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "157.50",
+        "bank_tx_id": "BMO-FEE-C",
+        "batch_id": "",
+        "entry_ids": [
+          "FEE-C"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "210.00",
+        "bank_tx_id": "BMO-FEE-D",
+        "batch_id": "",
+        "entry_ids": [
+          "FEE-D"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "450.00",
+        "bank_tx_id": "BMO-VP-D",
+        "batch_id": "",
+        "entry_ids": [
+          "VP-D"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "200.00",
+        "bank_tx_id": "BMO-VP-A",
+        "batch_id": "",
+        "entry_ids": [
+          "VP-A"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "200.00",
+        "bank_tx_id": "BMO-VP-C",
+        "batch_id": "",
+        "entry_ids": [
+          "VP-C"
+        ],
+        "mode": "ONE_TO_ONE"
+      },
+      {
+        "account_id": "TRUST-OP-01",
+        "amount": "1000.00",
+        "bank_tx_id": "BMO-DISB-C",
+        "batch_id": "",
+        "entry_ids": [
+          "DISB-C"
+        ],
+        "mode": "ONE_TO_ONE"
+      }
+    ],
+    "unbacked": []
+  },
+  "period_end": "2026-11-30",
+  "period_start": "2026-11-01",
+  "policy_snapshot": {
+    "as_of_timestamp": "2026-12-02T10:00:00-08:00",
+    "bank_freshness_max_business_hours": 24,
+    "bc_statutory_holidays": [
+      "2026-01-01",
+      "2026-02-16",
+      "2026-04-03",
+      "2026-05-18",
+      "2026-07-01",
+      "2026-08-03",
+      "2026-09-07",
+      "2026-10-12",
+      "2026-11-11",
+      "2026-12-25",
+      "2026-12-26"
+    ],
+    "gst_rate": "0.05",
+    "match_date_window_business_days": 3,
+    "outstanding_item_max_age_days": 180,
+    "period_end": "2026-11-30",
+    "period_start": "2026-11-01",
+    "settlement_window_business_days": {
+      "CHEQUE": 6,
+      "EFT_PAD": 5,
+      "E_TRANSFER": 1,
+      "WIRE": 1
+    },
+    "variance_tolerance": "0.00",
+    "verification_cutoff_date": "2026-11-30"
+  },
+  "pooled_available_funds": {
+    "TRUST-OP-01": {
+      "approved_unpaid_vendor_bills": "600.00",
+      "available_balance": "17780.00",
+      "closing_balance": "17780.00",
+      "cutoff": "2026-11-30",
+      "distributable_available": "17780.00",
+      "ok": true,
+      "outstanding_unpaid_cheques_and_efts": "0.00",
+      "pending_credits": "0.00",
+      "pending_debits": "0.00",
+      "pooled_available_surplus": "2000.00",
+      "proposed_owner_draws": "9839.60",
+      "restricted_deposits_held": "5340.40",
+      "unidentified_suspense_held": "0.00"
+    }
+  },
+  "prototype": "RFI-04",
+  "scenario_dir": "fixtures/scenarios/S09_omitted_gst",
+  "specification": "RFI-03 v1.1",
+  "stage_a_failures": [],
+  "three_way_reconciliation": {
+    "TRUST-OP-01": {
+      "account_id": "TRUST-OP-01",
+      "allocation_issues": [],
+      "cutoff": "2026-11-30",
+      "leg1_adjusted_bank": "17780.00",
+      "leg1_components": {
+        "bmo_closing_balance": "17780.00",
+        "deposits_in_transit": "0.00",
+        "dit_items": [],
+        "outstanding_items": [],
+        "outstanding_payments": "0.00",
+        "source": "bmo_export_meta.json closing_balance plus substantiated Buildium in-transit/outstanding entries"
+      },
+      "leg2_register": "17780.00",
+      "leg2_source": "buildium_trust_register_summary.csv",
+      "leg3_principal_sum": "17780.00",
+      "leg3_source": "buildium_principal_balances.csv",
+      "legs_agree": true,
+      "recomputation": {
+        "message": "recomputation agrees",
+        "ok": true,
+        "owner_ids": [],
+        "recomputed_sum": "17780.00",
+        "register_agrees": true,
+        "rows": [
+          {
+            "agrees": true,
+            "movement": "3607.30",
+            "opening": "1500.00",
+            "principal_id": "OWN-A",
+            "principal_type": "OWNER",
+            "recomputed_closing": "5107.30",
+            "reported_closing": "5107.30"
+          },
+          {
+            "agrees": true,
+            "movement": "1502.45",
+            "opening": "800.00",
+            "principal_id": "OWN-B",
+            "principal_type": "OWNER",
+            "recomputed_closing": "2302.45",
+            "reported_closing": "2302.45"
+          },
+          {
+            "agrees": true,
+            "movement": "418.20",
+            "opening": "2000.00",
+            "principal_id": "OWN-C",
+            "principal_type": "OWNER",
+            "recomputed_closing": "2418.20",
+            "reported_closing": "2418.20"
+          },
+          {
+            "agrees": true,
+            "movement": "1411.65",
+            "opening": "1200.00",
+            "principal_id": "OWN-D",
+            "principal_type": "OWNER",
+            "recomputed_closing": "2611.65",
+            "reported_closing": "2611.65"
+          },
+          {
+            "agrees": true,
+            "movement": "29.70",
+            "opening": "1100.00",
+            "principal_id": "TEN-A1",
+            "principal_type": "TENANT_DEPOSIT",
+            "recomputed_closing": "1129.70",
+            "reported_closing": "1129.70"
+          },
+          {
+            "agrees": true,
+            "movement": "27.00",
+            "opening": "1000.00",
+            "principal_id": "TEN-A2",
+            "principal_type": "TENANT_DEPOSIT",
+            "recomputed_closing": "1027.00",
+            "reported_closing": "1027.00"
+          },
+          {
+            "agrees": true,
+            "movement": "31.05",
+            "opening": "1150.00",
+            "principal_id": "TEN-B1",
+            "principal_type": "TENANT_DEPOSIT",
+            "recomputed_closing": "1181.05",
+            "reported_closing": "1181.05"
+          },
+          {
+            "agrees": true,
+            "movement": "24.30",
+            "opening": "900.00",
+            "principal_id": "TEN-C1",
+            "principal_type": "TENANT_DEPOSIT",
+            "recomputed_closing": "924.30",
+            "reported_closing": "924.30"
+          },
+          {
+            "agrees": true,
+            "movement": "28.35",
+            "opening": "1050.00",
+            "principal_id": "TEN-D1",
+            "principal_type": "TENANT_DEPOSIT",
+            "recomputed_closing": "1078.35",
+            "reported_closing": "1078.35"
+          }
+        ]
+      }
+    }
+  },
+  "verification_cutoff_date": "2026-11-30"
+}

@@ -1,0 +1,12 @@
+{
+  "export_id": "EXP-OP-01",
+  "account_id": "TRUST-OP-01",
+  "period_start": "2026-11-01",
+  "period_end": "2026-11-30",
+  "generated_at": "2026-12-02T08:00:00-08:00",
+  "source_filename": "bmo_transactions.csv",
+  "opening_balance": "36048.45",
+  "closing_balance": "40000.00",
+  "available_balance": "40000.00",
+  "file_sha256": "b1ffafcc2c89cbe05b0113691750f58cf88b6989142bf4faa260aaa921a4057c"
+}

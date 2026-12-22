@@ -1,0 +1,221 @@
+[
+  {
+    "buildium_fee_gst": "16.80",
+    "buildium_mgmt_fee": "336.00",
+    "buildium_placement_fee": "0.00",
+    "buildium_proposed_amount": "0.00",
+    "carveout_rows": [
+      {
+        "amount": "29.70",
+        "liability_id": "INT-TEN-A1",
+        "type": "RTA_INTEREST"
+      },
+      {
+        "amount": "27.00",
+        "liability_id": "INT-TEN-A2",
+        "type": "RTA_INTEREST"
+      }
+    ],
+    "current_period_prior_disbursements": "0.00",
+    "discrepancies": [],
+    "eligibility": "NO_DISBURSEMENT_REQUIRED",
+    "failed_control_ids": [],
+    "fee_gst": "16.80",
+    "fees_already_posted_to_ledger": true,
+    "independent_eligible_disbursement": "0.00",
+    "independently_calculated_fees_and_gst": "352.80",
+    "investigation_items": [],
+    "management_fee": "336.00",
+    "missing_evidence": [],
+    "opening_unrestricted_owner_balance": "1500.00",
+    "other_authorized_deductions": "0.00",
+    "outstanding_unpaid_obligations": "0.00",
+    "owner_borne_restricted_carveouts": "56.70",
+    "owner_id": "OWN-A",
+    "paid_bill_ids": [
+      "BILL-LAND-A"
+    ],
+    "placement_fee": "0.00",
+    "post_draw_unrestricted": "5090.50",
+    "pre_draw_principal": "5090.50",
+    "prior_disbursement_ids": [],
+    "property_id": "PROP-A",
+    "raw_distributable_surplus": "0.00",
+    "required_reserve": "5090.50",
+    "trace_refs": [
+      "T00038",
+      "T00052",
+      "T00053",
+      "T00054",
+      "T00064"
+    ],
+    "trust_account_id": "TRUST-OP-01",
+    "unpaid_bill_ids": [],
+    "unrestricted_available_before_reserve": "5090.50",
+    "variance": "0.00",
+    "verified_paid_vendor_expenses": "200.00",
+    "verified_settled_owner_receipts": "4200.00",
+    "verified_settled_rent": "4200.00"
+  },
+  {
+    "buildium_fee_gst": "36.50",
+    "buildium_mgmt_fee": "230.00",
+    "buildium_placement_fee": "500.00",
+    "buildium_proposed_amount": "0.00",
+    "carveout_rows": [
+      {
+        "amount": "31.05",
+        "liability_id": "INT-TEN-B1",
+        "type": "RTA_INTEREST"
+      }
+    ],
+    "current_period_prior_disbursements": "0.00",
+    "discrepancies": [],
+    "eligibility": "NO_DISBURSEMENT_REQUIRED",
+    "failed_control_ids": [],
+    "fee_gst": "36.50",
+    "fees_already_posted_to_ledger": true,
+    "independent_eligible_disbursement": "0.00",
+    "independently_calculated_fees_and_gst": "766.50",
+    "investigation_items": [],
+    "management_fee": "230.00",
+    "missing_evidence": [],
+    "opening_unrestricted_owner_balance": "800.00",
+    "other_authorized_deductions": "0.00",
+    "outstanding_unpaid_obligations": "0.00",
+    "owner_borne_restricted_carveouts": "31.05",
+    "owner_id": "OWN-B",
+    "paid_bill_ids": [],
+    "placement_fee": "500.00",
+    "post_draw_unrestricted": "2302.45",
+    "pre_draw_principal": "2302.45",
+    "prior_disbursement_ids": [],
+    "property_id": "PROP-B",
+    "raw_distributable_surplus": "0.00",
+    "required_reserve": "2302.45",
+    "trace_refs": [
+      "T00039",
+      "T00055",
+      "T00056",
+      "T00057",
+      "T00065"
+    ],
+    "trust_account_id": "TRUST-OP-01",
+    "unpaid_bill_ids": [],
+    "unrestricted_available_before_reserve": "2302.45",
+    "variance": "0.00",
+    "verified_paid_vendor_expenses": "0.00",
+    "verified_settled_owner_receipts": "2300.00",
+    "verified_settled_rent": "2300.00"
+  },
+  {
+    "buildium_fee_gst": "7.50",
+    "buildium_mgmt_fee": "150.00",
+    "buildium_placement_fee": "0.00",
+    "buildium_proposed_amount": "0.00",
+    "carveout_rows": [
+      {
+        "amount": "24.30",
+        "liability_id": "INT-TEN-C1",
+        "type": "RTA_INTEREST"
+      }
+    ],
+    "current_period_prior_disbursements": "1000.00",
+    "discrepancies": [],
+    "eligibility": "NO_DISBURSEMENT_REQUIRED",
+    "failed_control_ids": [],
+    "fee_gst": "7.50",
+    "fees_already_posted_to_ledger": true,
+    "independent_eligible_disbursement": "0.00",
+    "independently_calculated_fees_and_gst": "157.50",
+    "investigation_items": [],
+    "management_fee": "150.00",
+    "missing_evidence": [],
+    "opening_unrestricted_owner_balance": "2000.00",
+    "other_authorized_deductions": "0.00",
+    "outstanding_unpaid_obligations": "0.00",
+    "owner_borne_restricted_carveouts": "24.30",
+    "owner_id": "OWN-C",
+    "paid_bill_ids": [
+      "BILL-LAND-C"
+    ],
+    "placement_fee": "0.00",
+    "post_draw_unrestricted": "2418.20",
+    "pre_draw_principal": "2418.20",
+    "prior_disbursement_ids": [
+      "DISB-C"
+    ],
+    "property_id": "PROP-C",
+    "raw_distributable_surplus": "0.00",
+    "required_reserve": "2418.20",
+    "trace_refs": [
+      "T00040",
+      "T00058",
+      "T00059",
+      "T00060",
+      "T00066"
+    ],
+    "trust_account_id": "TRUST-OP-01",
+    "unpaid_bill_ids": [],
+    "unrestricted_available_before_reserve": "2418.20",
+    "variance": "0.00",
+    "verified_paid_vendor_expenses": "200.00",
+    "verified_settled_owner_receipts": "1800.00",
+    "verified_settled_rent": "1800.00"
+  },
+  {
+    "buildium_fee_gst": "10.00",
+    "buildium_mgmt_fee": "200.00",
+    "buildium_placement_fee": "0.00",
+    "buildium_proposed_amount": "0.00",
+    "carveout_rows": [
+      {
+        "amount": "28.35",
+        "liability_id": "INT-TEN-D1",
+        "type": "RTA_INTEREST"
+      }
+    ],
+    "current_period_prior_disbursements": "0.00",
+    "discrepancies": [],
+    "eligibility": "NO_DISBURSEMENT_REQUIRED",
+    "failed_control_ids": [],
+    "fee_gst": "10.00",
+    "fees_already_posted_to_ledger": true,
+    "independent_eligible_disbursement": "0.00",
+    "independently_calculated_fees_and_gst": "210.00",
+    "investigation_items": [],
+    "management_fee": "200.00",
+    "missing_evidence": [],
+    "opening_unrestricted_owner_balance": "1200.00",
+    "other_authorized_deductions": "0.00",
+    "outstanding_unpaid_obligations": "600.00",
+    "owner_borne_restricted_carveouts": "28.35",
+    "owner_id": "OWN-D",
+    "paid_bill_ids": [
+      "BILL-D-PLUMB"
+    ],
+    "placement_fee": "0.00",
+    "post_draw_unrestricted": "2011.65",
+    "pre_draw_principal": "2611.65",
+    "prior_disbursement_ids": [],
+    "property_id": "PROP-D",
+    "raw_distributable_surplus": "0.00",
+    "required_reserve": "2011.65",
+    "trace_refs": [
+      "T00041",
+      "T00061",
+      "T00062",
+      "T00063",
+      "T00067"
+    ],
+    "trust_account_id": "TRUST-OP-01",
+    "unpaid_bill_ids": [
+      "BILL-D-ELEC"
+    ],
+    "unrestricted_available_before_reserve": "2011.65",
+    "variance": "0.00",
+    "verified_paid_vendor_expenses": "450.00",
+    "verified_settled_owner_receipts": "2100.00",
+    "verified_settled_rent": "2100.00"
+  }
+]

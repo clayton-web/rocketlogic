@@ -1,0 +1,2 @@
+account_id,bank_name,account_mask,account_type,currency,trust_designated,expected_opening_balance
+TRUST-OP-01,BMO,****1101,TRUST_OPERATING,CAD,true,9788.35

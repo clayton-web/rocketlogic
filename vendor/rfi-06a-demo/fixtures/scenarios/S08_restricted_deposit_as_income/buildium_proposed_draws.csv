@@ -1,0 +1,5 @@
+draw_proposal_id,trust_account_id,owner_id,property_id,proposed_amount,buildium_mgmt_fee,buildium_placement_fee,buildium_fee_gst,fees_already_posted_to_ledger,as_of_date
+DRAW-A,TRUST-OP-01,OWN-A,PROP-A,5720.20,336.00,0.00,16.80,true,2026-11-30
+DRAW-B,TRUST-OP-01,OWN-B,PROP-B,1802.45,230.00,500.00,36.50,true,2026-11-30
+DRAW-C,TRUST-OP-01,OWN-C,PROP-C,1918.20,150.00,0.00,7.50,true,2026-11-30
+DRAW-D,TRUST-OP-01,OWN-D,PROP-D,1511.65,200.00,0.00,10.00,true,2026-11-30

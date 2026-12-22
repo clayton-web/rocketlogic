@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rocket Financial Integrity — Demonstration</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="banner" role="status">
+    Synthetic demonstration data only. No live bank, Buildium, or client records. Eligibility for human review is not financial approval. Nothing here is paid.
+  </div>
+
+  <header class="top">
+    <div>
+      <p class="eyebrow">Rocket Financial Integrity</p>
+      <h1>Owner disbursement verification</h1>
+      <p class="lede">
+        The accounting system proposes a disbursement. This software independently recalculates the amount from bank evidence and the books, then shows whether the proposal is ready for a person to review.
+      </p>
+    </div>
+    <ol class="steps">
+      <li>Select a synthetic scenario</li>
+      <li>Run independent verification</li>
+      <li>Review figures, exceptions, and evidence</li>
+    </ol>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Synthetic scenarios">
+      <h2>Scenarios</h2>
+      <p class="hint">Representative cases for accounting staff, brokerage management, and prospective clients.</p>
+      <div id="scenario-list" class="scenario-list">
+        <p class="muted">Loading scenarios…</p>
+      </div>
+      <details class="more">
+        <summary>All synthetic scenarios</summary>
+        <div id="all-scenarios" class="scenario-list compact"></div>
+      </details>
+    </aside>
+
+    <main class="main">
+      <section id="empty-state" class="panel empty">
+        <h2>Select a scenario to begin</h2>
+        <p>
+          Each case uses the existing verification engine. The demonstration displays those results.
+          It does not recalculate draws, approve payments, or connect to live systems.
+        </p>
+        <ul class="principles">
+          <li>Proposed amount versus independently calculated disbursement</li>
+          <li>Three-way reconciliation of bank, register, and client balances</li>
+          <li>Available cash and restricted tenant funds</li>
+          <li>Plain-language reasons when a disbursement is blocked or needs investigation</li>
+        </ul>
+      </section>
+
+      <section id="loading-state" class="panel hidden" aria-live="polite">
+        <h2>Running independent verification…</h2>
+        <p class="muted">The validated engine is checking bank evidence, books, fees, restricted funds, and proposed draws.</p>
+      </section>
+
+      <section id="error-state" class="panel error hidden" role="alert">
+        <h2>Verification could not be completed</h2>
+        <p id="error-message"></p>
+        <ul id="error-details"></ul>
+      </section>
+
+      <section id="results" class="hidden">
+        <div class="result-head panel">
+          <div>
+            <p class="eyebrow" id="result-scenario-id"></p>
+            <h2 id="result-title"></h2>
+            <p id="result-headline"></p>
+            <p class="boundary" id="result-boundary"></p>
+          </div>
+          <dl class="meta">
+            <div><dt>Cutoff</dt><dd id="result-cutoff"></dd></div>
+            <div><dt>Period</dt><dd id="result-period"></dd></div>
+            <div><dt>Run</dt><dd id="result-run"></dd></div>
+          </dl>
+        </div>
+
+        <div class="counts" id="eligibility-counts"></div>
+
+        <section class="panel">
+          <h3>Consolidated owner disbursements</h3>
+          <p class="hint">Proposed amounts come from the accounting package. Independent amounts come from the verification engine.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Owner</th>
+                  <th>Property</th>
+                  <th class="num">Proposed</th>
+                  <th class="num">Independently calculated</th>
+                  <th class="num">Difference</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="owner-rows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>Three-way reconciliation</h3>
+          <p class="hint">Leg 1 is the adjusted bank balance. Leg 2 is the trust register. Leg 3 is the sum of client principal balances.</p>
+          <div id="recon-cards" class="cards"></div>
+        </section>
+
+        <section class="panel">
+          <h3>Available funds and restricted funds</h3>
+          <p class="hint">Restricted tenant deposits stay ring-fenced. They are not treated as cash available for owner disbursement.</p>
+          <div id="funds-cards" class="cards"></div>
+        </section>
+
+        <section class="panel">
+          <h3>Banking evidence</h3>
+          <div id="bank-cards" class="cards"></div>
+        </section>
+
+        <section class="panel">
+          <h3>Exceptions, missing evidence, and blocked reasons</h3>
+          <div id="exceptions"></div>
+        </section>
+
+        <section class="panel" id="owner-detail-panel">
+          <h3>Individual owner verification</h3>
+          <p class="hint" id="owner-detail-hint">Select an owner in the table above to see the independent roll-forward and supporting records.</p>
+          <div id="owner-detail"></div>
+        </section>
+
+        <section class="panel">
+          <h3>Download verification reports and audit records</h3>
+          <p class="hint">These files are the review package written for this verification run.</p>
+          <ul id="downloads" class="downloads"></ul>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <footer class="foot">
+    Local synthetic demonstration. No payment execution. No financial approval. Rocket Core is not used.
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+bill_id,trust_account_id,property_id,owner_id,vendor_name,invoice_number,invoice_date,subtotal,gst,pst,total,status,allocation_group_id,allocation_pct,invoice_doc_present,source_doc_ref
+BILL-D-PLUMB,TRUST-OP-01,PROP-D,OWN-D,Harbour Plumbing,INV-450,2026-11-12,428.57,21.43,0.00,450.00,PAID,,100.00,false,DOC-BILL-D-PLUMB
+BILL-D-ELEC,TRUST-OP-01,PROP-D,OWN-D,Cordova Electric,INV-600,2026-11-12,571.43,28.57,0.00,600.00,APPROVED_UNPAID,,100.00,true,DOC-BILL-D-ELEC
+BILL-LAND-A,TRUST-OP-01,PROP-A,OWN-A,Cedar Landscaping,INV-400,2026-11-12,190.48,9.52,0.00,200.00,PAID,ALLOC-LAND,50.00,true,DOC-BILL-LAND-A
+BILL-LAND-C,TRUST-OP-01,PROP-C,OWN-C,Cedar Landscaping,INV-400,2026-11-12,190.48,9.52,0.00,200.00,PAID,ALLOC-LAND,50.00,true,DOC-BILL-LAND-C
