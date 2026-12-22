@@ -31,6 +31,14 @@
     {
       "source": "/inspection/:path*",
       "destination": "https://rocket-inspection-app.vercel.app/inspection/:path*"
+    },
+    {
+      "source": "/core",
+      "destination": "https://rocket-communicator-web.vercel.app/core"
+    },
+    {
+      "source": "/core/:path*",
+      "destination": "https://rocket-communicator-web.vercel.app/core/:path*"
     }
   ]
 }
